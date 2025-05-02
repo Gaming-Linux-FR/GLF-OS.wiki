@@ -1,1 +1,1 @@
-Welcome to the Nixos-by-GLF wiki!
+Welcome to the GLF OS wiki!
