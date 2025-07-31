@@ -6,7 +6,7 @@
   - [Configurations personnalisées](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configurations-personnalis%C3%A9es)
   - [A propos des mises à jour](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/A-propos-des-mise-%C3%A0-jour)
 * [Assistance](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Assistance)
-  -[Formulaire de dépannage](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Formulaire-de-d%C3%A9pannage)
+  - [Formulaire de dépannage](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Formulaire-de-d%C3%A9pannage)
 * [Développement](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/D%C3%A9veloppement)
 * [F.A.Q.](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/FAQ)
 * [Roadmap](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Roadmap)
