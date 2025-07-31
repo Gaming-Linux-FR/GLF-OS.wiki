@@ -15,6 +15,6 @@
   - [Erreur de pilote avec un ancien GPU nvidia](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-le-pilote-avec-un-ancien-GPU-Nvidia)
 * [Développement](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/D%C3%A9veloppement)
   - [Comment contribuer](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Comment-contribuer)
-  - (Problèmes courants](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Probl%C3%A8mes-courants)
+  - [Problèmes courants](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Probl%C3%A8mes-courants)
 * [F.A.Q.](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/FAQ)
 * [Roadmap](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Roadmap)
