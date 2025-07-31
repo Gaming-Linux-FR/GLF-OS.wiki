@@ -1,3 +1,8 @@
+Cette documentation est en cours de rédaction et est sujet aux changements.
+De nombreuses illustrations (images, gif) apparaîtront au fil du temps.
+Certaines fonctionnalités décrites peuvent ne pas être encore fusionnées.
+Consultez cette [pull-request](https://github.com/GLF-OS/Nixos-by-GLF/pull/100).
+
 Gaming Linux Fr est une communauté de passionnés articulée autour d’un Discord, d’un site web et de la chaîne Youtube de Vinceff. Aujourd’hui, nous sommes la première communauté francophone dédiée au jeu vidéo sur Linux.
 
 Nous lançons régulièrement des projets pour améliorer l’accessibilité de Linux. Par exemple, nous avons déjà travaillé sur des scripts pour Arch Linux (Architect) ainsi que sur des applications pour faciliter l’installation des logiciels telles que Easy Flatpak.
