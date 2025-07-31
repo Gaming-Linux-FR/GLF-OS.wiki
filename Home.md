@@ -1,10 +1,3 @@
----
-title: Accueil
-layout: home
-has_children: true
-nav_order: 1
----
-
 {: .in-progress }
 > - Cette documentation est en cours de rédaction et est sujet aux changements.
 > - De nombreuses illustrations (images, gif) apparaîtront au fil du temps.
