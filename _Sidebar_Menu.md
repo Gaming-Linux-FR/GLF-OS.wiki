@@ -8,7 +8,7 @@
 * [Assistance](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Assistance)
   - [Aider l'utilisateur](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Aider-l'utilisateur)
   - [Formulaire de dépannage](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Formulaire-de-d%C3%A9pannage)
-  - [Débugguer la configuration d'un utilisateur à l'aide du flocon](https://gaming-linux-fr.github.io/GLF-OS/pages/assistance/debugUserConfigurationWithFlake.html)](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/D%C3%A9bugguer-la-configuration-d'un-utilisateur-%C3%A0-l'aide-du-flocon)
+  - [Débugguer la configuration d'un utilisateur à l'aide du flocon](https://gaming-linux-fr.github.io/GLF-OS/pages/assistance/debugUserConfigurationWithFlake.html)(https://github.com/Gaming-Linux-FR/GLF-OS/wiki/D%C3%A9bugguer-la-configuration-d'un-utilisateur-%C3%A0-l'aide-du-flocon)
 * [Développement](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/D%C3%A9veloppement)
 * [F.A.Q.](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/FAQ)
 * [Roadmap](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Roadmap)
