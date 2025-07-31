@@ -1,10 +1,3 @@
----
-title: Premier tour d'horizon
-layout: default
-parent: Documentation
-nav_order: 2
----
-
 {: .in-progress }
 > En cours d'écriture.
 
