@@ -1,9 +1,3 @@
----
-title: Configurations personnalisées
-layout: default
-parent: Documentation
----
-
 # Configurations personnalisées
 
 **GLF-OS** fournit un espace pour ajouter vos configurations personnalisés dans `/etc/nixos/customConfig/default.nix`
