@@ -9,7 +9,7 @@
   - [Aider l'utilisateur](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Aider-l'utilisateur)
   - [Formulaire de dépannage](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Formulaire-de-d%C3%A9pannage)
   - [Débugguer la configuration d'un utilisateur à l'aide du flocon](https://gaming-linux-fr.github.io/GLF-OS/pages/assistance/debugUserConfigurationWithFlake.html)
-  - [EasyFlatpak n'est pas installé](https://gaming-linux-fr.github.io/GLF-OS/pages/assistance/easyFlatpakNotInstalled.html)
+  - [EasyFlatpak n'est pas installé](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/EasyFlatpak-n'est-pas-install%C3%A9)
 * [Développement](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/D%C3%A9veloppement)
 * [F.A.Q.](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/FAQ)
 * [Roadmap](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Roadmap)
