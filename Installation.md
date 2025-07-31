@@ -1,11 +1,3 @@
----
-title: Installation
-layout: default
-parent: Documentation
-nav_order: 1
----
-
-
 {: .in-progress }
 > Cette page est en travaux et peut être incomplète.
 
