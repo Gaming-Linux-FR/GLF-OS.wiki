@@ -1,5 +1,5 @@
 * Formulaire de dépannage
-* Aider l'utilisateur
+* [Aider l'utilisateur](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Aider-l'utilisateur)
 * Debugger la configuration d'un utilisateur à l'aide du flocon
 * EasyFlatpak n'est pas installé
 * Erreur avec Nvidia Dynamic Boost
