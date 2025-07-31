@@ -1,0 +1,7 @@
+* Formulaire de dépannage
+* Aider l'utilisateur
+* Debugger la configuration d'un utilisateur à l'aide du flocon
+* EasyFlatpak n'est pas installé
+* Erreur avec Nvidia Dynamic Boost
+* Erreur avec Nvidia après une mise à jour
+* Erreur de pilote avec un ancien GPU Nvidia
