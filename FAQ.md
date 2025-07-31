@@ -1,0 +1,2 @@
+Qu’est-ce que GLF OS ?
+GLF OS est le nom d’un des projets les plus fous réalisés par la communauté Gaming Linux Fr. Ce projet consiste à réaliser un système d’exploitation, autour d’un cahier des charges stricte et 100% réalisé par la communauté pour la communauté.
