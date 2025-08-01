@@ -1,10 +1,4 @@
----
-title: Comment contribuer ? 
-layout: default
-parent: Développement
----
-
-{: .in-progress }
+> [!WARNING]
 > Cette page est en cours d'écriture.
 
 
@@ -54,7 +48,7 @@ ssh-keygen -t ed25519 -f ~/.ssh/github
 
 Appuyez plusieurs fois sur **ENTER**. 
 
-{: .note }
+> [!NOTE]
 > Vous pouvez ajouter un mot de passe à votre clé si vous le souhaitez.
 > Vous pouvez remplacer "github" par n'importe quel mots, il s'agit d'une simple chaine de caractères, le nom n'a aucune importance.
 
