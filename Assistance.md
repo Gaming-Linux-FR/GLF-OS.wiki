@@ -1,7 +1,7 @@
 * [Formulaire de dépannage](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Formulaire-de-d%C3%A9pannage)
 * [Aider l'utilisateur](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Aider-l'utilisateur)
-* Debugger la configuration d'un utilisateur à l'aide du flocon
-* EasyFlatpak n'est pas installé
-* Erreur avec Nvidia Dynamic Boost
-* Erreur avec Nvidia après une mise à jour
-* Erreur de pilote avec un ancien GPU Nvidia
+* [Debugger la configuration d'un utilisateur à l'aide du flocon](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/D%C3%A9bugguer-la-configuration-d'un-utilisateur-%C3%A0-l'aide-du-flocon)
+* [EasyFlatpak n'est pas installé](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/EasyFlatpak-n'est-pas-install%C3%A9)
+* [Erreur avec Nvidia Dynamic Boost](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-Nvidia-Dynamic-Boost)
+* [Erreur avec Nvidia après une mise à jour](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-Nvidia-apr%C3%A8s-la-mise-%C3%A0-jour)
+* [Erreur de pilote avec un ancien GPU Nvidia](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-le-pilote-avec-un-ancien-GPU-Nvidia)
