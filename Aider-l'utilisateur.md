@@ -1,19 +1,12 @@
----
-title: Aider un utilisateur 
-layout: default
-parent: Assistance
-nav_order: 2
----
-
-{: .warning }
+> [!CAUTION]
 > * Cette page se base sur le PR #100 qui n'est pas encore fusionné dans dev. 
 
 # Contexte
 
 Un utilisateur demande de l'aide à propos d'un problème, vous devez récolter des informations pour pouvoir l'aider à le résoudre.
-Cette page vise à vous guider pour l'aider efficacemment.
+Cette page vise à vous guider pour l'aider efficacement.
 
-{: .info }
+> [!NOTE]
 > N'oubliez pas de récolter les informations, ce sont ces informations qui permettent d'améliorer la documentation et réparer les problèmes connus.
 
 ## Réunir des informations
