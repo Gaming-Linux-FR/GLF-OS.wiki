@@ -1,8 +1,8 @@
-* [Accueil](https://github.com/Gaming-Linux-FR/GLF-OS/wiki) / [Home](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Home_EN)
+* [Accueil](https://github.com/Gaming-Linux-FR/GLF-OS/wiki)
 * [Documentation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Documentation)
-  - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation) / [Install](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Install)
-  - [Premier tour d'horizon](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Premier-tour-d'horizon) / [First overview](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/First-overview)
-  - [Configuration matérielle minimale](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configuration-mat%C3%A9rielle-minimale) / [Minimal configuration](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/minimalConfiguration)
+  - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation)
+  - [Premier tour d'horizon](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Premier-tour-d'horizon)
+  - [Configuration matérielle minimale](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configuration-mat%C3%A9rielle-minimale)
   - [Configurations personnalisées](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configurations-personnalis%C3%A9es)
   - [A propos des mises à jour](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/A-propos-des-mise-%C3%A0-jour)
 * [Assistance](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Assistance)
@@ -18,3 +18,10 @@
   - [Problèmes courants](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Probl%C3%A8mes-courants)
 * [F.A.Q.](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/FAQ)
 * [Roadmap](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Roadmap)
+
+---
+* [Home](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Home_EN)
+* Documentation
+  - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Install)
+  - [First overview](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/First-overview)
+  - [Minimal configuration](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/minimalConfiguration)
