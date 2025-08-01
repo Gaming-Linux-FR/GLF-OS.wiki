@@ -1,6 +1,6 @@
 * [Accueil](https://github.com/Gaming-Linux-FR/GLF-OS/wiki)
 * [Documentation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Documentation)
-  - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation)
+  - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation) - [Install](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Home_EN)
   - [Premier tour d'horizon](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Premier-tour-d'horizon)
   - [Configuration matérielle minimale](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configuration-mat%C3%A9rielle-minimale)
   - [Configurations personnalisées](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configurations-personnalis%C3%A9es)
