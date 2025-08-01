@@ -280,7 +280,7 @@ sudo nvidia-smi --version
 Maintenant que vous avez confirmé que la modification a bien résolu le problème, il vous reste plus qu'à ouvrir une issue pour expliquer ce que vous avez fait. 
 Une pull request "propre" sera ensuite ouverte pour inclure les modifications.
 
-{: .todo }
+> [!WARNING]
 > Lorsque le projet à introduit les changements au projet, l'utilisateur doit ensuite rebasculer sur l'input GLF d'origine, sinon il ne recevra pas les mises à jours du module. 
 
 
