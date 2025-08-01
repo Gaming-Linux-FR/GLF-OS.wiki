@@ -50,7 +50,7 @@ Appuyez plusieurs fois sur **ENTER**.
 
 > [!NOTE]
 > Vous pouvez ajouter un mot de passe à votre clé si vous le souhaitez.
-> Vous pouvez remplacer "github" par n'importe quel mots, il s'agit d'une simple chaine de caractères, le nom n'a aucune importance.
+> Vous pouvez remplacer "github" par n'importe quel mots, il s'agit d'une simple chaîne de caractères, le nom n'a aucune importance.
 
 Après avoir généré la clé, vous devriez voir deux nouveaux fichiers dans `~/.ssh` à savoir : 
 
@@ -171,7 +171,7 @@ l'ensemble de vos modifications en un seul commit.
 Faites `git log` et repérez le commit précédent votre première modification (de la branche actuelle). 
 Récupérer le hash dudit commit. 
 
-Saissiez la commande : 
+Saisissez la commande : 
 
 ```bash
 git rebase -i <HASH>
@@ -213,4 +213,4 @@ Expliquez dans le message ce que vous avez fait, si une issue lié existe, indiq
 
 Validez votre pull request. 
 
-A partir d'ici, nous contrôllons votre pull request et vous indiquons si elle est conforme ou non. 
+A partir d'ici, nous contrôlons votre pull request et vous indiquons si elle est conforme ou non. 
