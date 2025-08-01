@@ -1,29 +1,29 @@
 {: .in-progress }
 > Cette page est en travaux et peut être incomplète.
 
-# <img src="../../assets/images/requirement.svg" style="width: 24px; height: 24px; vertical-align: middle;"> Pré-requis
+# <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/requirement.svg" width="24"> Pré-requis
 
-- <img src="../../assets/images/usbKey.svg" style="width: 32px; height: 32px; vertical-align: middle;"> Une clé USB d'une capacité minimale de 8Go.
-- <img src="../../assets/images/balenaEtcher.png" style="width: 32px; height: 32px; vertical-align: middle;"> [Balena Etcher](https://etcher.balena.io/#download-etcher)
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> Une clé USB d'une capacité minimale de 8Go.
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/balenaEtcher.png" width="32"> [Balena Etcher](https://etcher.balena.io/#download-etcher)
 
 	{: .warning }
 	>Nous vous recommandons l'utilisation de balena etcher à la place de ventoy lors du flash de l'iso.
 	> L'utilisation de ventoy semble parfois bloquer l'iso d'installation à "l'étape 1" du boot, ce n'est pas systématique ni spécifique à GLF-OS.
 
-- <img src="../../assets/images/logo.png" style="width: 32px; height: 32px; vertical-align: middle;"> Une image ISO GLF, téléchargeable via [torrent](https://github.com/GLF-OS/Nixos-by-GLF/releases/download/release/glf-os.torrent) ou [directement](https://kdrive.infomaniak.com/app/share/280110/669a1cd6-21fd-4c5c-9ba0-c2f13b7bb18e).
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="32"> Une image ISO GLF, téléchargeable via [torrent](https://github.com/GLF-OS/Nixos-by-GLF/releases/download/release/glf-os.torrent) ou [directement](https://kdrive.infomaniak.com/app/share/280110/669a1cd6-21fd-4c5c-9ba0-c2f13b7bb18e).
 
 	{: .info }
 	> L'hébergeur du lien vers l'iso a une limite de **100 téléchargements par heure**.
 
-- <img src="../../assets/images/computer.svg" style="width: 32px; height: 32px; vertical-align: middle;"> Un ordinateur répondant à la [configuration minimale](./minimalConfiguration.html).
-- <img src="../../assets/images/network.svg" style="width: 32px; height: 32px; vertical-align: middle;"> Une connexion internet.
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/computer.svg" width="32"> Un ordinateur répondant à la [configuration minimale](./minimalConfiguration.html).
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/network.svg" width="32"> Une connexion internet.
 	
-## <img src="../../assets/images/checksum.svg" style="width: 24px; height: 24px; vertical-align: middle;"> Vérification du Checksum (Optionnel mais recommandé)
+## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/checksum.svg" width="32"> Vérification du Checksum (Optionnel mais recommandé)
 
 1. Téléchargez le fichier de checksum depuis l'un des liens de téléchargement.
 2. Utilisez un outil de vérification de checksum pour comparer le fichier téléchargé avec le checksum fourni.
 
-## <img src="../../assets/images/usbKey.svg" style="width: 24px; height: 24px; vertical-align: middle;"> Rendre l'USB bootable
+## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> Rendre l'USB bootable
 
 1. **Branchez votre USB** : Insérez la clé USB dans votre ordinateur.
 2. **Ouvrez Balena Etcher** : Lancez l'application Balena Etcher.
@@ -33,44 +33,45 @@
 
 À présent, vous êtes prêt à installer GLF-OS. 🎉
 
-## <img src="../../assets/images/installation.svg" style="width: 24px; height: 24px; vertical-align: middle;"> Installation
+## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/installation.svg" width="32"> Installation
 
 {: .info }
 > - GLF-OS ne prend pas en charge `secureboot` pour le moment, vous devrez le désactiver avant l'installation auquel cas, vous aurez des difficultés à démarrer l'iso d'installation.
 > - Les systèmes BIOS (legacy) et UEFI sont pris en charge.
 
-### <img src="../../assets/images/boot.svg" style="width: 24px; height: 24px; vertical-align: middle;"> Démarrage depuis l'USB
+### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/boot.svg" width="24"> Démarrage depuis l'USB
 
 1. **Redémarrez votre ordinateur** : Éteignez puis rallumez votre ordinateur.
 2. **Accédez au menu de démarrage** : Appuyez sur la touche correspondante à votre constructeur pour accéder au menu de démarrage (voir [tableau des touches](https://www.malekal.com/liste-touches-acces-bios-boot-menu-constructeur/)).
 3. **Sélectionnez votre clé USB** : Choisissez votre clé USB comme périphérique de démarrage.
    
-### <img src="../../assets/images/settings.svg" style="width: 24px; height: 24px; vertical-align: middle;"> Configuration initiale
+### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/settings.svg" width="24"> Configuration initiale
 
-<img src="./installationAssets/00.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/00.png">
+
 1. **Menu de démarrage** : Un menu apparaît. Restez sur la première option. Si vous avez plus de 16Go de RAM, vous pouvez charger l'ISO dans la mémoire RAM avec l'option **copytoram**.
 2. **Connexion Internet** : Si vous utilisez le Wi-Fi, connectez-vous en cliquant en haut à droite de l'écran, puis sélectionnez "Wi-Fi" et connectez-vous à votre réseau.
 
-### <img src="../../assets/images/assistant.svg" style="width: 24px; height: 24px; vertical-align: middle;"> Assistant d'installation
+### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/assistant.svg" width="24"> Assistant d'installation
 
 {: .screen }
-<img src="./installationAssets/01.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/01.png">
 **Langue** : Sélectionnez votre langue.
 
 {: .screen }
-<img src="./installationAssets/02.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/02.png>
 **TimeZone**: Sélectionnez votre emplacement pour définir le fuseau horaire.
 
 {: .screen }
-<img src="./installationAssets/03.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/03.png>
 **Clavier** : Sélectionnez la disposition de votre clavier.
 
 {: .screen }
-<img src="./installationAssets/04.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/04.png>
 **Informations utilisateur** : Remplissez les informations relatives à votre utilisateur.
 
 {: .screen }
-<img src="./installationAssets/05.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/05.png>
 **Environnement de bureau** : Sélectionnez l'environnement de bureau GNOME.
 
 {: .screen }
