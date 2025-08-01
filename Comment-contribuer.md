@@ -82,7 +82,7 @@ pbcopy < ~/.ssh/github.pub
 
 ### Vérifier la clé SSH 
 
-{: .note }
+> [!NOTE]
 > - Vérifier la clé en copiant la ligne de commande de github, adapter après l'argument -f
 > - Donner le retour de commande à github 
 > - Vérifier la connexion entre git et github 
@@ -110,7 +110,7 @@ Depuis votre machine,
 git clone https://github.com/Gaming-Linux-FR/GLF-OS
 ```
 
-{: .note }
+> [!NOTE]
 > Remplacez `Gaming-Linux-FR` par votre nom d'utilisateur Github, `GLF-OS` par le nom de votre fork, si vous l'avez nommé différemment. 
 
 ### Créer une branche 
@@ -139,7 +139,7 @@ Une fois que vous avez confirmé que vous êtes bien sur dev, créez une nouvell
 git checkout -b maNouvelleBranche
 ```
 
-{: .note }
+> [!NOTE]
 > - Nous ne sommes pas pointilleux sur le nom des branches que vous utilisez.
 > - Si vous n'avez pas d'idée, voici quelques exemples : 
 >   - `feature_addSteamEnv`
@@ -161,7 +161,7 @@ git commit -m "Mise à jour du flocon utilisateur"
 
 ### Bonus: nettoyez l'historique de votre branche
 
-{: .note }
+> [!NOTE]
 > - Reformuler, 
 > - Illustrer.
 
@@ -177,7 +177,7 @@ Saissiez la commande :
 git rebase -i <HASH>
 ```
 
-{: .note }
+> [!NOTE]
 > - Remplacez <HASH> par celui que vous avez récupéré plus tôt. 
 
 Une fenêtre avec un éditeur de texte apparaît, repérez la première ligne : 
