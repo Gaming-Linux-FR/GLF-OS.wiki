@@ -1,8 +1,3 @@
----
-title: F.A.Q 
-layout: default 
----
-
 # F.A.Q 
 
 ## Qu’est-ce que GLF OS ?
@@ -10,7 +5,7 @@ layout: default
 GLF OS est le nom d’un des projets les plus fous réalisés par la communauté Gaming Linux Fr.
 Ce projet consiste à réaliser un système d’exploitation, autour d’un cahier des charges stricte et 100% réalisé par la communauté pour la communauté.
 
-{: .info }
+> [!IMPORTANT]
 > Notez que secureboot doit être désactivé pour que GLF-OS fonctionne. 
 
 ## Comptez-vous proposer une installation entièrement hors-ligne ? 
@@ -23,7 +18,7 @@ Toutes les étapes pour installer GLF OS sont décrites [ici](https://gaming-lin
 
 ## Quelle est la durée moyenne de l'installation ?
 
-{: .info }
+> [!IMPORTANT]
 > La durée d'installation fait référence au moment où vous avez cliqué sur **Installer**. 
 
 La durée d'installation dépend de votre bande passante. A titre d'exemple, avec la fibre et une machine récente, comptez entre 8 et 12 minutes.
@@ -38,7 +33,7 @@ Nous avons observé un minimum de **500Mo** téléchargés durant l'installation
 
 ## Le téléchargement est lent durant l'installation ! 
 
-Les sources distribuant le cache de construction des paquets peuvent parfois être ralenties dans la journée en fonction du traffic. 
+Les sources distribuant le cache de construction des paquets peuvent parfois être ralenties dans la journée en fonction du trafic. 
 
 ## Mon installation reste bloquée à 46% ! 
 
@@ -46,7 +41,7 @@ En raison de la nature de Nix, l'installateur calamares ne reçoit pas d'informa
 Ainsi, la barre de progression semble bloquée à 46% mais ne l'est pas.
 Vous pouvez cliquer sur la petite loupe en bas à droite de l'installateur pour voir ce qu'il se passe. 
 
-{: .info }
+> [!IMPORTANT]
 > Ce problème d'affichage n'est pas directement de notre ressors, il est aussi présent avec NixOS. 
 > Nous n'avons pas l'intention de le corriger, la faible valeur ajoutée par rapport à l'énorme charge de travail impliquée ne vaut pas l'investissement.
 
@@ -122,12 +117,12 @@ Si vous avez déjà installé la version stable, vous pouvez passer sur la versi
 }
 ```
 
-{: .info }
+> [!IMPORTANT]
 > Nous ne conseillons cette manipulation uniquement pour les personnes voulant faire des tests ou dans le cas de matériel hyper récent et non pris en charge en version stable.
 
 ## Comment mon système se met à jour ? 
 
-Les mises à jour sont automatiques, un petit programme se lance dans les 5 minutes suivant le démarrage de votre ordinateur. Si une mise à jour est à appliquer, une notification apparaitra. Il vous faudra redémarrer votre système pour l'appliquer.
+Les mises à jour sont automatiques, un petit programme se lance dans les 5 minutes suivant le démarrage de votre ordinateur. Si une mise à jour est à appliquer, une notification apparaîtra. Il vous faudra redémarrer votre système pour l'appliquer.
 
 Il est également possible de vérifier et d'appliquer manuellement les mises à jour via les commandes suivantes :
 
@@ -135,7 +130,7 @@ Il est également possible de vérifier et d'appliquer manuellement les mises à
 - `glf-build` : Teste la mise à jour
 - `glf-boot` : Applique la mise à jour
 
-{: .info }
+> [!IMPORTANT]
 > Un redémarrage régulier est conseillé pour l'application de l'ensemble des mises à jour.
 
 ## Comment afficher / retirer les informations affichées en haut de l'écran lorsqu'on lance un jeu ?
