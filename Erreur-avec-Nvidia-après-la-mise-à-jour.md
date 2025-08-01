@@ -1,9 +1,3 @@
----
-title: Erreur avec Nvidia après une mise à jour
-layout: default
-parent: Assistance
----
-
 # Nature du problème
 
 Après une reconstruction via `glf-switch`, si vous disposez d'un GPU Nvidia, vous pourriez obtenir l'erreur suivante : 
