@@ -35,3 +35,6 @@
   - [Troubleshooting form](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Troubleshooting-form)
   - [Help user](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Help-User)
   - [Debug userconfiguration with flake](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Debug-user-configuration-with-flake)
+  - [easyFlatpak not installed](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/easyFlatpak-not-installed)
+  - [Error Nvidia Dynamic Boost](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Error-Nvidia-Dynamic-Boost)
+  - [Error with Nvidia after update](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Error-with-Nvidia--after-update)
