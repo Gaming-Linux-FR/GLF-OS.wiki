@@ -42,4 +42,5 @@
 * Development
   - [How contribute](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/How-contribute)
   - [Common issue](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Common-issue)
-
+* [F.A.Q.](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/F.A.Q)
+* [Roadmap](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Roadmap_EN)
