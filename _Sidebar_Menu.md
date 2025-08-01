@@ -31,3 +31,7 @@
   - [Minimal configuration](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/minimalConfiguration)
   - [Custom configuration](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Custom-configuration)
   - [About update](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/About-update)
+* Support
+  - [Troubleshooting form](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Troubleshooting-form)
+  - [Help user](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Help-User)
+  - [Debug userconfiguration with flake](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Debug-user-configuration-with-flake)
