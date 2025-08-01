@@ -1,10 +1,4 @@
----
-title: EasyFlatpak n'est pas installé 
-layout: default
-parent: Assistance
----
-
-{: .warning }
+> [!CAUTION]
 > Cette page deviendra caduc lorsqu'*EasyFlatpak* sera fournis via un paquet nix natif au lieu de flatpak.
 
 # Nature du problème
