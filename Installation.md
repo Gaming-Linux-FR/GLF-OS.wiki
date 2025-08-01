@@ -59,38 +59,38 @@
 **Langue** : Sélectionnez votre langue.
 
 {: .screen }
-<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/02.png>
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/02.png">
 **TimeZone**: Sélectionnez votre emplacement pour définir le fuseau horaire.
 
 {: .screen }
-<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/03.png>
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/03.png">
 **Clavier** : Sélectionnez la disposition de votre clavier.
 
 {: .screen }
-<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/04.png>
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/04.png">
 **Informations utilisateur** : Remplissez les informations relatives à votre utilisateur.
 
 {: .screen }
-<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/05.png>
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/05.png">
 **Environnement de bureau** : Sélectionnez l'environnement de bureau GNOME.
 
 {: .screen }
-<img src="./installationAssets/06.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/06.png">
 **Partitionnement** : Cliquez sur "Effacer le disque".
 
 {: .screen }
-<img src="./installationAssets/07.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/07.png">
 **Lancement de l'installation** : Cliquez sur "Installer".
 
 {: .screen }
-> <img src="./installationAssets/08.png" style="width: 100%; height: 100%;">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/08.png;">
 > - La barre de chargement restera *bloqué* un moment à 46%, c'est normal. Cliquez sur la loupe en bas à droite pour voir les détails de l'installation.
 
 {: .screen }
-<img src="./installationAssets/09.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/09.png">
 
 {: .screen }
-<img src="./installationAssets/10.png" style="width: 100%; height: 100%;">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/10.png">
 
 ### <img src="../../assets/images/end.svg" style="width: 24px; height: 24px; vertical-align: middle;"> Finalisation
 
