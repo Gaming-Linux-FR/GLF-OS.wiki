@@ -12,7 +12,7 @@
 
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="32"> Une image ISO GLF, téléchargeable via [torrent](https://github.com/GLF-OS/Nixos-by-GLF/releases/download/release/glf-os.torrent) ou [directement](https://kdrive.infomaniak.com/app/share/280110/669a1cd6-21fd-4c5c-9ba0-c2f13b7bb18e).
 
-> [!NOTE]
+> [!IMPORTANT]
 > L'hébergeur du lien vers l'iso a une limite de **100 téléchargements par heure**.
 
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/computer.svg" width="32"> Un ordinateur répondant à la [configuration minimale](./minimalConfiguration.html).
@@ -35,7 +35,7 @@
 
 ## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/installation.svg" width="32"> Installation
 
-> [!NOTE]
+> [!IMPORTANT]
 > - GLF-OS ne prend pas en charge `secureboot` pour le moment, vous devrez le désactiver avant l'installation auquel cas, vous aurez des difficultés à démarrer l'iso d'installation.
 > - Les systèmes BIOS (legacy) et UEFI sont pris en charge.
 
