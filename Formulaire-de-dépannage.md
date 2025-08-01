@@ -37,7 +37,7 @@ free -h
 '
 ```
 
-{: .info }
+> [!NOTE]
 > Un alias qui propose la même commande : `glf-systemInfo`
 
 ## 3. Actions déjà entreprises : 
