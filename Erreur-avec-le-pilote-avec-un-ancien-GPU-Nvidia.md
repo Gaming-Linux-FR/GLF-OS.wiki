@@ -1,9 +1,3 @@
----
-title: Erreur avec le pilote avec un ancien GPU Nvidia
-layout: default
-parent: Assistance
----
-
 # Nature du problème
 
 Si vous lancez la commande `sudo dmesg`, si vous disposez d'un GPU Nvidia, vous pourriez obtenir l'erreur suivante : 
@@ -38,7 +32,7 @@ hardware.nvidia.package = lib.mkForce config.boot.kernelPackages.nvidiaPackages.
 hardware.nvidia.dynamicBoost.enable = lib.mkForce false;
 ```
 
-{: .info }
+> [!IMPORTANT]
 > Si vous êtes amené à utiliser un vieux pilote, vous devrez aussi désactiver la fonctionnalité `DynamicBoost` disponible sur les pilotes `560.xx`.<br>
 > Cette seconde ligne vous permet de corriger l'erreur lié à [Dynamic Boost](./errorNvidiaDynamicBoost.html).
 
