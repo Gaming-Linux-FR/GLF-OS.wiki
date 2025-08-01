@@ -1,4 +1,4 @@
-{: .in-progress }
+> [!WARNING]
 > - Cette documentation est en cours de rédaction et est sujet aux changements.
 > - De nombreuses illustrations (images, gif) apparaîtront au fil du temps.
 > - Certaines fonctionnalités décrites peuvent ne pas être encore fusionnées.
