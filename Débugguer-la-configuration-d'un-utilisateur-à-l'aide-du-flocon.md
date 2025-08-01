@@ -1,15 +1,8 @@
----
-title: Débugguer la configuration d'un utilisateur à l'aide du flocon 
-layout: default
-parent: Assistance
-nav_order: 3
----
-
-{: .in-progress }
+> [!WARNING]
 > Cette page est en cours de rédaction, elle peut être incomplète.
 > La documentation décrit un cas d'utilisation fonctionnant uniquement après que la Pull Request #100 ait été fusionné. 
 
-{: .todo }
+> [!WARNING]
 > Illustrer ce que voit l'utilisateur & l'assistant
 
 Nous allons voir ici comment aider l'utilisateur en profitant du mécanisme des flocons.
@@ -102,12 +95,12 @@ DRIVER version      : 565.77
 CUDA Version        : 12.7
 ```
 
-{: .note }
+> [!NOTE]
 > Puisque nous savons déjà comment résoudre le problème, passons à l'étape dédié aux tests
 
 ## Création d'une branche de debug 
 
-{: .info }
+> [!IMPORTANT]
 > Nous allons supposer que vous avez déjà configuré git et votre compte Github, si vous ne l'avez pas fait, consulter la page sur "Comment contribuer". 
 
 - Depuis la page du [projet](https://github.com/Gaming-Linux-FR/GLF-OS), cliquez sur le bouton `Fork` pour créer une copie du projet. 
@@ -129,7 +122,7 @@ git checkout main
 git checkout -b debug_user 
 ```
 
-{: .note }
+> [!NOTE]
 > Le nom de la nouvelle branche n'a pas d'importance, essayez de mettre un prefix `debug_` ou n'importe qu'elle information qui permette de clairement 
 > comprendre le rôle de cette branche. 
 
@@ -185,7 +178,7 @@ Ensuite, il ajoute une nouvelle ligne pointant vers votre dépôt :
   };
 ```
 
-{: .note }
+> [!NOTE]
 > Vous devez faire attention à bien préciser le nom de votre branche de debug, auquel cas, les modifications portés sur votre branche n'auront aucune 
 > conséquence sur la machine utilisateur. 
 
@@ -263,7 +256,7 @@ git commit -m "Fixer la version du pilote nvidia sur 470, désactivation de dyna
 git push origin 
 ```
 
-{: .info }
+> [!IMPORTANT]
 > Prenez le temps d'indiquer un message à vos commits, ça vous permettra à vous aux mainteneurs du projet de comprendre ce que vous avez fait.
 
 ## Test de la correction chez l'utilisateur 
