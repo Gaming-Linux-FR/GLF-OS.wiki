@@ -29,3 +29,5 @@
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Install)
   - [First overview](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/First-overview)
   - [Minimal configuration](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/minimalConfiguration)
+  - [Custom configuration](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Custom-configuration)
+  - [About update](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/About-update)
