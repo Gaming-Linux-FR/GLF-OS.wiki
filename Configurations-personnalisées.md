@@ -5,7 +5,7 @@ Si la configuration actuelle et les flatpaks ne répondent pas entièrement à v
 
 Voici un exemple pratique, nous allons ajouter zsh. 
 
-L'option permettant d'installer zsh est `programs.zsh.enable` ([doc](https://search.nixos.org/options?channel=24.11&from=0&size=50&sort=relevance&type=packages&query=programs.zsh)).
+L'option permettant d'installer zsh est `programs.zsh.enable` ([doc](https://search.nixos.org/options?channel=25.05&from=0&size=50&sort=relevance&type=packages&query=programs.zsh)).
 
 **Ouvrez** le fichier `/etc/nixos/customConfig/default.nix`
 
