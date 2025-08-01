@@ -1,11 +1,5 @@
----
-title: Problèmes courant
-layout: default
-parent: Développement
----
-
 Cette page vise à référencer des problèmes rencontrés durant le développement. 
-Il s'agit de notes diversent qui pourraient aider à l'avenir. 
+Il s'agit de notes diverses qui pourraient aider à l'avenir. 
 
 # 2025-01-06
 
@@ -64,5 +58,5 @@ Le passage à `nixos-unstable` pour le GLF-OS permettait d'afficher des erreurs 
 
 Après modification du flocon, le problème a été corrigé, les modifications de calamares pour GLF-OS revenus. 
 
-{: .warning }
+> [!CAUTION]
 > Faites attentions aux montées de version de Nix. 
