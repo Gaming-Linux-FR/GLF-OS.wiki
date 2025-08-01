@@ -28,7 +28,7 @@ Si GLF-OS ne vous satisfait pas complètement, nous vous avons laissé à dispos
 
 Pour faciliter les quelques interactions que vous pourriez avoir avec le terminal, nous avons ajoutés des commandes `glf`. 
 
-> [!TIP]
+> [!IMPORTANT]
 > Ces nouvelles commandes sont des alias vers des commandes NixOS plus verbeuse.
 > Notez que ces alias fonctionnent uniquement si vous avez la fonctionnalité expérimental `flake` d'activé, ce qui est le cas par défaut avec GLF-OS.
 
