@@ -11,7 +11,7 @@ Cette page vise à vous guider pour l'aider efficacement.
 
 ## Réunir des informations
 
-Si l'utilisateur ne l'a pas fait, demandez-lui de récupérer ce [formulaire](./troubleshootingForm.html) et d'y répondre. 
+Si l'utilisateur ne l'a pas fait, demandez-lui de récupérer ce [formulaire](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Formulaire-de-d%C3%A9pannage) et d'y répondre. 
 
 ## Interpréter les informations
 
