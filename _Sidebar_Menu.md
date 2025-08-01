@@ -38,3 +38,8 @@
   - [easyFlatpak not installed](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/easyFlatpak-not-installed)
   - [Error Nvidia Dynamic Boost](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Error-Nvidia-Dynamic-Boost)
   - [Error with Nvidia after update](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Error-with-Nvidia--after-update)
+  - [Error with Nvidia driver for old gpu](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Error-with-Nvidia-driver-for-old-gpu)
+* Development
+  - [How contribute](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/How-contribute)
+  - [Common issue](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Common-issue)
+
