@@ -1,3 +1,5 @@
+<img width="32" height="32" alt="france" src="https://github.com/user-attachments/assets/583204a5-84b5-4d62-b6e7-5ea84618c67c" />
+
 * [Accueil](https://github.com/Gaming-Linux-FR/GLF-OS/wiki)
 * [Documentation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Documentation)
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation)
@@ -20,6 +22,8 @@
 * [Roadmap](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Roadmap)
 
 ---
+<img width="32" height="32" alt="united-kingdom" src="https://github.com/user-attachments/assets/38055b70-cbc6-476f-9e4d-8731463fc914" />
+
 * [Home](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Home_EN)
 * Documentation
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Install)
