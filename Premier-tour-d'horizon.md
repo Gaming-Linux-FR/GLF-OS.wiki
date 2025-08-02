@@ -1,6 +1,6 @@
 # Premier tour d'horizon de GLF-OS
 
-Après vous êtres connecté à votre session, vous remarquerez que GNOME est pré-configuré. 
+Après vous êtres connecté à votre session, vous remarquerez que GNOME est pré-configuré, et que vos pilotes graphiques sont déjà installés, que vous ayez une carte intel, amd ou nvidia, vous profitez d'ores et déjà, de pilotes frais prêts pour du gaming et du multimédia.
 
 Nous vous proposons des extensions comme `GSConnect` pour vous connecter à votre smartphone, `Caféine` pour désactiver le `screensaver` et la suspension automatique (pratique pour éviter la mise en veille durant vos sessions gamings). 
 
