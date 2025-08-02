@@ -45,38 +45,38 @@ Now you are ready to install GLF-OS. 🎉
 2. **Access the startup menu**: Press the key corresponding to your manufacturer to access the startup menu (see [key table FR website](https://www.malekal.com/liste-touches-acces-bios-boot-menu-constructeur/)).
 3. **Select your USB drive**: Choose your USB drive as the boot device.
    
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/settings.svg" width="24"> Configuration initiale
+### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/settings.svg" width="24"> Initial setup
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/00.png">
 
-1. **Menu de démarrage** : Un menu apparaît. Restez sur la première option. Si vous avez plus de 16Go de RAM, vous pouvez charger l'ISO dans la mémoire RAM avec l'option **copytoram**.
-2. **Connexion Internet** : Si vous utilisez le Wi-Fi, connectez-vous en cliquant en haut à droite de l'écran, puis sélectionnez "Wi-Fi" et connectez-vous à votre réseau.
+1. **Startup menu**: A menu will appear. Stay on the first option. If you have more than 16GB of RAM, you can load the ISO into RAM using the **copytoram** option.
+2. **Internet connection**: If you are using Wi-Fi, connect by clicking on the top right of the screen, then select “Wi-Fi” and connect to your network.
 
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/assistant.svg" width="24"> Assistant d'installation
+### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/assistant.svg" width="24"> Installation wizard
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/01.png">
-> <b>Langue</b> : Sélectionnez votre langue.
+> <b>Language</b> : Select your language.
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/02.png">
-> <b>TimeZone</b>: Sélectionnez votre emplacement pour définir le fuseau horaire.
+> <b>TimeZone</b>: Select your location to set the time zone.
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/03.png">
-> <b>Clavier</b> : Sélectionnez la disposition de votre clavier.
+> <b>Keyboard</b> : Select your keyboard layout.
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/04.png">
-> <b>Informations utilisateur</b> : Remplissez les informations relatives à votre utilisateur.
+> <b>User information</b> : Fill in your user information.
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/05.png">
-> <b>Environnement de bureau</b> : Sélectionnez l'environnement de bureau GNOME.
+> <b>Desktop environment</b> : Select the GNOME desktop environment.
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/06.png">
-> <b>Partitionnement</b> : Cliquez sur "Effacer le disque".
+> <b>Partitioning</b> : Click on “Erase Disk.”
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/07.png">
-> <b>Lancement de l'installation</b> : Cliquez sur "Installer".
+<b>Start the installation</b>: Click “Install.”
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/08.png">
-> La barre de chargement restera *bloqué* un moment à 46%, c'est normal. Cliquez sur la loupe en bas à droite pour voir les détails de l'installation.
+>The loading bar will remain *stuck* at 46% for a moment, which is normal. Click on the magnifying glass at the bottom right to see the installation details.
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/09.png">
 
