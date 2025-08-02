@@ -73,7 +73,7 @@ Now you are ready to install GLF-OS. 🎉
 > <b>Partitioning</b> : Click on “Erase Disk.”
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/07.png">
-<b>Start the installation</b>: Click “Install.”
+> <b>Start the installation</b>: Click “Install.”
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/08.png">
 >The loading bar will remain *stuck* at 46% for a moment, which is normal. Click on the magnifying glass at the bottom right to see the installation details.
@@ -82,9 +82,9 @@ Now you are ready to install GLF-OS. 🎉
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/10.png">
 
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/end.svg" width="32"> Finalisation
+### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/end.svg" width="32"> Finalization
 
-1. **Redémarrage** : À la fin de l'installation, redémarrez votre ordinateur.
-2. **Retirez la clé USB** : Après l'apparition d'un écran noir, retirez la clé USB.
+1. **Restart**: At the end of the installation, restart your computer.
+2. **Remove the USB drive**: After a black screen appears, remove the USB drive.
 
-Félicitations, vous avez installé GLF-OS avec succès ! 🎉
+Congratulations, you have successfully installed GLF-OS! 🎉
