@@ -139,11 +139,11 @@ Un outil graphique nommé Mangohud Presets est mis à votre disposition pour cel
 
 ## J’ai un problème avec GLF OS, que faire ?
 
-Le mieux est de nous en faire part pour que l’on puisse vous aider à le résoudre ou à identifier un bug à faire corriger. Pour cela, vous pouvez nous en faire part sur Discord ou sur le Github dont les liens sont disponibles [ici](https://www.gaminglinux.fr/?page_id=8365#brxe-dd7c57).
+Le mieux est de nous en faire part pour que l’on puisse vous aider à le résoudre ou à identifier un bug à faire corriger. Pour cela, vous pouvez nous en faire part sur Discord ou sur le Github dont les liens sont disponibles [ici](https://www.gaminglinux.fr).
 
 ## Je souhaite soumettre une amélioration, comment faire ?
 
-Pour cela, vous pouvez nous en faire part sur Discord ou sur le Github dont les liens sont disponibles [ici](https://www.gaminglinux.fr/?page_id=8365#brxe-dd7c57).
+Pour cela, vous pouvez nous en faire part sur Discord ou sur le Github dont les liens sont disponibles [ici](https://www.gaminglinux.fr).
 
 ## Où trouver les informations sur les dernières nouveautés ?
 
