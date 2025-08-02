@@ -1,4 +1,4 @@
-🇫🇷
+### 🇫🇷
 * [**Accueil**](https://github.com/Gaming-Linux-FR/GLF-OS/wiki)
 * **Documentation**
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation)
@@ -21,7 +21,7 @@
 * [**Roadmap**](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Roadmap)
 
 ---
-🇬🇧
+### 🇬🇧
 * [**Home**](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Home_EN)
 * **Documentation**
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Install)
