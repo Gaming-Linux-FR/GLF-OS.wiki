@@ -11,6 +11,7 @@ Après vous êtres connecté à votre session, vous remarquerez que GNOME est pr
 Nous vous proposons des extensions comme `GSConnect` pour vous connecter à votre smartphone, `Caféine` pour désactiver le `screensaver` et la suspension automatique (pratique pour éviter la mise en veille durant vos sessions gamings). 
 
 L'extension `Dash-to-Dock` est également de la partie, les principaux launcher de jeux sont déjà épinglés !
+D'autres extensions sont disponibles dans l'application _extensions_ non actives par défaut (comme Bing Wallpaper, blur my shell, Tilling shell, et d'autres).
 
 Côté applications, nous vous proposons les applications de base pour répondre aux usages liés à la bureautique !
 
@@ -20,7 +21,6 @@ Les imprimantes sont pris en charge, vous n'avez qu'à l'ajouter à GNOME !
 > Les principaux pilotes sont présents pour répondre à un large panel de matériel. 
 > Si votre imprimante n'est pas pris en charge, faites-le nous savoir en ouvrant une issue sur github ou via discord. 
 
-Vivaldi est disponible si vous souhaitez jouer aux jeux en streaming.
 
 Si GLF-OS ne vous satisfait pas complètement, nous vous avons laissé à disposition `Easy Flatpak` qui est un magasin d'applications pour Flatpak. 
 
@@ -34,8 +34,8 @@ Pour faciliter les quelques interactions que vous pourriez avoir avec le termina
 
 | Nom             | Fonction                                                         | Alias de                                                                                                          |
 |------------------|------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
-| ```glf-update```    | Mise à jour du flocon (cherche les dernières versions du module GLF et Nixpkgs, ne concerne pas la mise à jour des flatpaks) | `sudo nix flake update --flake /etc/nixos`                                                                          |
+| ```glf-update```    | Forcer la mise à jour de son système. Nécessite un redémarrage. | `sudo nix flake update --flake /etc/nixos`                                                                          |
 | `glf-build`     | Construction de la génération (sans l'appliquer)                | `nh os build /etc/nixos -H GLF-OS`                                                                                  |
 | `glf-switch`    | Construction et application de la génération (appliqué maintenant) | `nh os switch /etc/nixos -H GLF-OS`                                                                                 |
 | `glf-boot`      | Construction et application de la génération (appliqué au prochain démarrage) | `nh os boot /etc/nixos -H GLF-OS`                                                                                   |
-| `glf-systeminfo`| Permet de récupérer des informations préliminaires sur l'appareil lors de dépannage | `echo -e "\n--- Infos ---";  inxi -M; echo -e "\n--- CPU ---"; lscpu \| grep -E "(Architecture\|CPU op-mode\|Vendor ID\|Model name\|Mode(s) opératoire(s) des processeurs\|Identifiant constructeur\|Nom de modèle)" \| awk "{print $@}"; echo -e "\n--- GPU ---"; lspci \| grep -E "VGA\|3D" \| xargs; echo -e "\n--- Disque ---"; df -h; echo -e "\n--- RAM ---"; free -h`|
+| `glf-systeminfo`| Voir les informations du système. | `echo -e "\n--- Infos ---";  inxi -M; echo -e "\n--- CPU ---"; lscpu \| grep -E "(Architecture\|CPU op-mode\|Vendor ID\|Model name\|Mode(s) opératoire(s) des processeurs\|Identifiant constructeur\|Nom de modèle)" \| awk "{print $@}"; echo -e "\n--- GPU ---"; lspci \| grep -E "VGA\|3D" \| xargs; echo -e "\n--- Disque ---"; df -h; echo -e "\n--- RAM ---"; free -h`|
