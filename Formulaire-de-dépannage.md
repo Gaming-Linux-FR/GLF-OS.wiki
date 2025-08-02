@@ -1,10 +1,3 @@
----
-title: Formulaire de dépannage 
-layout: default
-parent: Assistance
-nav_order: 1
----
-
 # Formulaire de dépannage pour les utilisateurs de GLF-OS
 
 Ce formulaire est conçu pour aider l'utilisateur à fournir des informations clairs et pertinentes pour la ou les personnes qui lui viennent en aide de sorte que ce dernier puisse se concentrer sur la résolution du problème.
