@@ -20,30 +20,30 @@
 	
 ## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/checksum.svg" width="32"> Checksum Verification (Optional but recommended)
 
-1. Téléchargez le fichier de checksum depuis l'un des liens de téléchargement.
-2. Utilisez un outil de vérification de checksum pour comparer le fichier téléchargé avec le checksum fourni.
+1. Download the checksum file from one of the download links.
+2. Use a checksum verification tool to compare the downloaded file with the provided checksum.
 
-## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> Rendre l'USB bootable
+## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> Make the USB bootable
 
-1. **Branchez votre USB** : Insérez la clé USB dans votre ordinateur.
-2. **Ouvrez Balena Etcher** : Lancez l'application Balena Etcher.
-3. **Sélectionnez l'ISO** : Cliquez sur **Flash from file**, puis sélectionnez l'ISO GLF-OS.
-4. **Sélectionnez la clé USB** : Cliquez sur **Select target**, puis choisissez votre clé USB.
-5. **Flashez l'ISO** : Cliquez sur **Flash!** et attendez la fin de l'opération.
+1. **Plug in your USB drive**: Insert the USB drive into your computer.
+2. **Open Balena Etcher**: Launch the Balena Etcher application.
+3. **Select the ISO**: Click **Flash from file**, then select the GLF-OS ISO.
+4. **Select the USB drive**: Click **Select target**, then choose your USB drive.
+5. **Flash the ISO**: Click **Flash!** and wait for the operation to complete.
 
-À présent, vous êtes prêt à installer GLF-OS. 🎉
+Now you are ready to install GLF-OS. 🎉
 
 ## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/installation.svg" width="32"> Installation
 
 > [!IMPORTANT]
-> - GLF-OS ne prend pas en charge `secureboot` pour le moment, vous devrez le désactiver avant l'installation auquel cas, vous aurez des difficultés à démarrer l'iso d'installation.
-> - Les systèmes BIOS (legacy) et UEFI sont pris en charge.
+> - GLF-OS does not currently support `secureboot`. You will need to disable it before installation, otherwise you will have difficulty booting the installation ISO.
+> - BIOS (legacy) and UEFI systems are supported.
 
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/boot.svg" width="24"> Démarrage depuis l'USB
+### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/boot.svg" width="24"> Booting from USB
 
-1. **Redémarrez votre ordinateur** : Éteignez puis rallumez votre ordinateur.
-2. **Accédez au menu de démarrage** : Appuyez sur la touche correspondante à votre constructeur pour accéder au menu de démarrage (voir [tableau des touches](https://www.malekal.com/liste-touches-acces-bios-boot-menu-constructeur/)).
-3. **Sélectionnez votre clé USB** : Choisissez votre clé USB comme périphérique de démarrage.
+1. **Restart your computer**: Turn off your computer and then turn it back on.
+2. **Access the startup menu**: Press the key corresponding to your manufacturer to access the startup menu (see [key table FR website](https://www.malekal.com/liste-touches-acces-bios-boot-menu-constructeur/)).
+3. **Select your USB drive**: Choose your USB drive as the boot device.
    
 ### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/settings.svg" width="24"> Configuration initiale
 
