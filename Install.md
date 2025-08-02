@@ -15,10 +15,10 @@
 > [!IMPORTANT]
 > The host of the link to the ISO has a limit of **100 downloads per hour**.
 
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/computer.svg" width="32"> Un ordinateur répondant à la [configuration minimale](./minimalConfiguration.html).
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/network.svg" width="32"> Une connexion internet.
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/computer.svg" width="32"> A computer that meets the [minimum requirements](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/minimalConfiguration).
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/network.svg" width="32"> An internet connection.
 	
-## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/checksum.svg" width="32"> Vérification du Checksum (Optionnel mais recommandé)
+## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/checksum.svg" width="32"> Checksum Verification (Optional but recommended)
 
 1. Téléchargez le fichier de checksum depuis l'un des liens de téléchargement.
 2. Utilisez un outil de vérification de checksum pour comparer le fichier téléchargé avec le checksum fourni.
