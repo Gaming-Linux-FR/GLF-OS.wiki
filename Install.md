@@ -10,10 +10,7 @@
 > We recommend using balena etcher instead of ventoy when flashing the ISO.
 > Using ventoy sometimes seems to block the installation ISO at “step 1” of the boot process, but this is not systematic or specific to GLF-OS
 
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="32"> A GLF ISO image, downloadable from [torrent](https://github.com/GLF-OS/Nixos-by-GLF/releases/download/release/glf-os.torrent) or [directly](https://kdrive.infomaniak.com/app/share/280110/669a1cd6-21fd-4c5c-9ba0-c2f13b7bb18e).
-
-> [!IMPORTANT]
-> The host of the link to the ISO has a limit of **100 downloads per hour**.
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="32"> A GLF ISO image, downloadable from [our website](https://www.gaminglinux.fr/glf-os/en/#brxe-arynvx).
 
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/computer.svg" width="32"> A computer that meets the [minimum requirements](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/minimalConfiguration).
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/network.svg" width="32"> An internet connection.
