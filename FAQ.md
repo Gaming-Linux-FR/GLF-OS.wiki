@@ -14,7 +14,7 @@ Non, nous utilisons une fonctionnalité de NixOS appelé *Flocon* qui a besoin d
 
 ## Je souhaite installer GLF OS sur mon PC, comment dois-je procéder ?
 
-Toutes les étapes pour installer GLF OS sont décrites [ici](https://gaming-linux-fr.github.io/GLF-OS/pages/documentation/Installation.html).
+Toutes les étapes pour installer GLF OS sont décrites [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation).
 
 ## Quelle est la durée moyenne de l'installation ?
 
