@@ -15,8 +15,7 @@ Les imprimantes sont pris en charge, vous n'avez qu'à l'ajouter à GNOME !
 > Les principaux pilotes sont présents pour répondre à un large panel de matériel. 
 > Si votre imprimante n'est pas pris en charge, faites-le nous savoir en ouvrant une issue sur github ou via discord. 
 
-
-Si GLF-OS ne vous satisfait pas complètement, nous vous avons laissé à disposition `Easy Flatpak` qui est un magasin d'applications pour Flatpak. 
+`Easy Flatpak` est le magasin d'applications de GLF OS qui vous permettra d'ajouter à votre système des milliers d'applications! 
 
 ## Les commandes de base 
 
