@@ -34,7 +34,7 @@ hardware.nvidia.dynamicBoost.enable = lib.mkForce false;
 
 > [!IMPORTANT]
 > Si vous êtes amené à utiliser un vieux pilote, vous devrez aussi désactiver la fonctionnalité `DynamicBoost` disponible sur les pilotes `560.xx`.<br>
-> Cette seconde ligne vous permet de corriger l'erreur lié à [Dynamic Boost](./errorNvidiaDynamicBoost.html).
+> Cette seconde ligne vous permet de corriger l'erreur lié à [Dynamic Boost](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-Nvidia-Dynamic-Boost).
 
 
 - **Sauvegardez** (`CTRL+O`, `ENTER`) puis **quittez** (`CTRL+X`, `ENTER`)
