@@ -1,9 +1,3 @@
-> [!WARNING]
-> En cours d'écriture.
-
-> [!WARNING]
-> A reformuler et illustrer, les principales idées ont été notées.
-
 # Premier tour d'horizon de GLF-OS
 
 Après vous êtres connecté à votre session, vous remarquerez que GNOME est pré-configuré. 
@@ -11,7 +5,7 @@ Après vous êtres connecté à votre session, vous remarquerez que GNOME est pr
 Nous vous proposons des extensions comme `GSConnect` pour vous connecter à votre smartphone, `Caféine` pour désactiver le `screensaver` et la suspension automatique (pratique pour éviter la mise en veille durant vos sessions gamings). 
 
 L'extension `Dash-to-Dock` est également de la partie, les principaux launcher de jeux sont déjà épinglés !
-D'autres extensions sont disponibles dans l'application _extensions_ non actives par défaut (comme Bing Wallpaper, blur my shell, Tilling shell, et d'autres).
+D'autres extensions sont disponibles dans l'application _extensions_ non actives par défaut (comme `Bing Wallpaper`, `blur my shell`, `Tilling shell`, et d'autres).
 
 Côté applications, nous vous proposons les applications de base pour répondre aux usages liés à la bureautique !
 
