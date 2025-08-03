@@ -2,8 +2,8 @@
 
 - [Qu’est-ce que GLF OS ?](#quest-ce-que-glf-os-)
 - [Comptez-vous proposer une installation entièrement hors-ligne ?](#comptez-vous-proposer-une-installation-entièrement-hors-ligne-)
-- [Je souhaite installer GLF OS sur mon PC, comment dois-je procéder ?](#je-souhaite-installer-glf-os-sur-mon-PC,-comment-dois-je-procéder-)
-- [Quelle est la durée moyenne de l'installation ?](#quelle-est-la-durée-moyenne-de-l'installation-)
+- [Je souhaite installer GLF OS sur mon PC, comment dois-je procéder ?](#je-souhaite-installer-glf-os-sur-mon-PC-comment-dois-je-procéder-)
+- [Quelle est la durée moyenne de l'installation ?](#quelle-est-la-durée-moyenne-de-linstallation-)
 - [Combien de données sont téléchargées pendant l'installation ?](#combien-de-données-sont-telechargees-pendant-linstallation-)
 - [Le téléchargement est lent durant l'installation !](#le-téléchargement-est-lent-durant-l'installation-)
 - [Mon installation reste bloquée à 46% !](#mon-installation-reste-bloquée-à-46%-)
