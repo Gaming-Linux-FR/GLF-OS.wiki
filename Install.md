@@ -4,11 +4,11 @@
 # <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/requirement.svg" width="24"> Prerequisites
 
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> A USB flash drive with a minimum capacity of 8GB.
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/balenaEtcher.png" width="32"> [Balena Etcher](https://etcher.balena.io/#download-etcher)
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/balenaEtcher.png" width="32"> [balenaEtcher](https://etcher.balena.io/#download-etcher)
 
 > [!CAUTION]
-> We recommend using balena etcher instead of ventoy when flashing the ISO.
-> Using ventoy sometimes seems to block the installation ISO at “step 1” of the boot process, but this is not systematic or specific to GLF-OS
+> We recommend using balenaEtcher instead of Ventoy when flashing the ISO.
+> Using Ventoy sometimes seems to block the installation ISO at “step 1” of the boot process, but this is not systematic or specific to GLF-OS
 
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="32"> A GLF OS ISO image, downloadable from [our website](https://www.gaminglinux.fr/glf-os/en/#brxe-arynvx).
 
@@ -23,7 +23,7 @@
 ## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> Make the USB bootable
 
 1. **Plug in your USB drive**: Insert the USB drive into your computer.
-2. **Open Balena Etcher**: Launch the Balena Etcher application.
+2. **Open balenaEtcher**: Launch the Balena Etcher application.
 3. **Select the ISO**: Click **Flash from file**, then select the GLF-OS ISO.
 4. **Select the USB drive**: Click **Select target**, then choose your USB drive.
 5. **Flash the ISO**: Click **Flash!** and wait for the operation to complete.
