@@ -1,6 +1,3 @@
-> [!CAUTION]
-> * Cette page se base sur le PR #100 qui n'est pas encore fusionné dans dev. 
-
 # Contexte
 
 Un utilisateur demande de l'aide à propos d'un problème, vous devez récolter des informations pour pouvoir l'aider à le résoudre.
