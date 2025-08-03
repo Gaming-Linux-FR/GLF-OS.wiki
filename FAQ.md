@@ -3,6 +3,16 @@
 - [Qu’est-ce que GLF OS ?](#qu’est-ce-que-glf-os-?)
 - [Comptez-vous proposer une installation entièrement hors-ligne ?](#comptez-vous-proposer-une-installation-entièrement-hors-ligne-?)
 - [Je souhaite installer GLF OS sur mon PC, comment dois-je procéder ?](#je-souhaite-installer-glf-os-sur-mon-PC,-comment-dois-je-procéder-?)
+- [Quelle est la durée moyenne de l'installation ?](#quelle-est-la-durée-moyenne-de-l'installation-?)
+- [Combien de données sont téléchargées pendant l'installation ?](#combien-de-données-sont-téléchargées-pendant-l'installation-?)
+- [Le téléchargement est lent durant l'installation !](#le-téléchargement-est-lent-durant-l'installation-!)
+- [Mon installation reste bloquée à 46% !](#mon-installation-reste-bloquée-à-46%-!)
+- [Je ne vois que GNOME et KDE comme choix d'environnement de bureau, avez-vous l'intention de supporter d'autres environnements ?](#je-ne-vois-que-gnome-et-kde-comme-choix-d'environnement-de-bureau,-avez-vous-l'intention-de-supporter-d'autres-environnements-?)
+- [Je viens d'installer GLF OS et la logithèque n'est pas présente. Que faire ?](#je-viens-d'installer-glf-os-et-la-logithèque-n'est-pas-présente.-que-faire-?)
+- [Puis-je passer GLF OS en "unstable" ?](#puis-je-passer-glf-os-en-"unstable"-?)
+- [Comment mon système se met à jour ?](#comment-mon-système-se-met-à-jour-?)
+- [Comment afficher / retirer les informations affichées en haut de l'écran lorsqu'on lance un jeu ?](#comment-afficher-/-retirer-les-informations-affichées-en-haut-de-l'écran-lorsqu'on-lance-un-jeu-?)
+
 
 ## Qu’est-ce que GLF OS ?
 
