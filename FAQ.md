@@ -11,7 +11,7 @@
 - [Je viens d'installer GLF OS et la logithèque n'est pas présente. Que faire ?](#je-viens-dinstaller-glf-os-et-la-logithèque-nest-pas-présente-que-faire-)
 - [Puis-je passer GLF OS en "unstable" ?](#puis-je-passer-glf-os-en-unstable-)
 - [Comment mon système se met à jour ?](#comment-mon-système-se-met-à-jour-)
-- [Comment afficher / retirer les informations affichées en haut de l'écran lorsqu'on lance un jeu ?](#comment-afficher-retirer-les-informations-affichées-en-haut-de-lécran-lorsquon-lance-un-jeu-)
+- [Comment afficher ou retirer les informations affichées en haut de l'écran lorsqu'on lance un jeu ?](#comment-afficher-ou-retirer-les-informations-affichées-en-haut-de-lécran-lorsquon-lance-un-jeu-)
 
 
 ## Qu’est-ce que GLF OS ?
