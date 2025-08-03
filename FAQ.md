@@ -147,7 +147,7 @@ Il est également possible de vérifier et d'appliquer manuellement les mises à
 > [!IMPORTANT]
 > Un redémarrage régulier est conseillé pour l'application de l'ensemble des mises à jour.
 
-## Comment afficher / retirer les informations affichées en haut de l'écran lorsqu'on lance un jeu ?
+## Comment afficher ou retirer les informations affichées en haut de l'écran lorsqu'on lance un jeu ?
 
 Un outil graphique nommé Mangohud Presets est mis à votre disposition pour cela.
 
