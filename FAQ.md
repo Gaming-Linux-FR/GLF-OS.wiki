@@ -7,7 +7,7 @@
 - [Combien de données sont téléchargées pendant l'installation ?](#combien-de-données-sont-téléchargées-pendant-linstallation-)
 - [Le téléchargement est lent durant l'installation !](#le-téléchargement-est-lent-durant-linstallation-)
 - [Mon installation reste bloquée à 46% !](#mon-installation-reste-bloquée-à-46-)
-- [Je ne vois que GNOME et KDE comme choix d'environnement de bureau, avez-vous l'intention de supporter d'autres environnements ?](#je-ne-vois-que-gnome-et-kde-comme-choix-d'environnement-de-bureau,-avez-vous-l'intention-de-supporter-d'autres-environnements-?)
+- [Je ne vois que GNOME et KDE comme choix d'environnement de bureau, avez-vous l'intention de supporter d'autres environnements ?](#je-ne-vois-que-gnome-et-kde-comme-choix-denvironnement-de-bureau-avez-vous-lintention-de-supporter-dautres-environnements-)
 - [Je viens d'installer GLF OS et la logithèque n'est pas présente. Que faire ?](#je-viens-d'installer-glf-os-et-la-logithèque-n'est-pas-présente.-que-faire-?)
 - [Puis-je passer GLF OS en "unstable" ?](#puis-je-passer-glf-os-en-"unstable"-?)
 - [Comment mon système se met à jour ?](#comment-mon-système-se-met-à-jour-?)
