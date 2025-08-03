@@ -1,5 +1,9 @@
 # F.A.Q 
 
+- [Qu’est-ce que GLF OS ?](#qu’est-ce-que-glf-os-?)
+- [Comptez-vous proposer une installation entièrement hors-ligne ?](#comptez-vous-proposer-une-installation-entièrement-hors-ligne-?)
+- [Je souhaite installer GLF OS sur mon PC, comment dois-je procéder ?](#je-souhaite-installer-glf-os-sur-mon-PC,-comment-dois-je-procéder-?)
+
 ## Qu’est-ce que GLF OS ?
 
 GLF OS est le nom d’un des projets les plus fous réalisés par la communauté Gaming Linux Fr.
