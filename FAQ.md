@@ -4,7 +4,7 @@
 - [Comptez-vous proposer une installation entièrement hors-ligne ?](#comptez-vous-proposer-une-installation-entièrement-hors-ligne-)
 - [Je souhaite installer GLF OS sur mon PC, comment dois-je procéder ?](#je-souhaite-installer-glf-os-sur-mon-PC,-comment-dois-je-procéder-)
 - [Quelle est la durée moyenne de l'installation ?](#quelle-est-la-durée-moyenne-de-l'installation-)
-- [Combien de données sont téléchargées pendant l'installation ?](#combien-de-données-sont-téléchargées-pendant-linstallation-)
+- [Combien de données sont téléchargées pendant l'installation ?](#combien-de-données-sont-telechargees-pendant-linstallation-)
 - [Le téléchargement est lent durant l'installation !](#le-téléchargement-est-lent-durant-l'installation-)
 - [Mon installation reste bloquée à 46% !](#mon-installation-reste-bloquée-à-46%-)
 - [Je ne vois que GNOME et KDE comme choix d'environnement de bureau, avez-vous l'intention de supporter d'autres environnements ?](#je-ne-vois-que-gnome-et-kde-comme-choix-d'environnement-de-bureau,-avez-vous-l'intention-de-supporter-d'autres-environnements-?)
