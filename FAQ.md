@@ -1,6 +1,6 @@
 # F.A.Q 
 
-- [Qu’est-ce que GLF OS ?](##qu’est-ce-que-glf-os-?)
+- [Qu’est-ce que GLF OS ?](#qu’est-ce-que-glf-os-?)
 - [Comptez-vous proposer une installation entièrement hors-ligne ?](#comptez-vous-proposer-une-installation-entièrement-hors-ligne-?)
 - [Je souhaite installer GLF OS sur mon PC, comment dois-je procéder ?](#je-souhaite-installer-glf-os-sur-mon-PC,-comment-dois-je-procéder-?)
 - [Quelle est la durée moyenne de l'installation ?](#quelle-est-la-durée-moyenne-de-l'installation-?)
