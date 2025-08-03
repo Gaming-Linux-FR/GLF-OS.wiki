@@ -12,7 +12,9 @@
 - [Puis-je passer GLF OS en "unstable" ?](#puis-je-passer-glf-os-en-unstable-)
 - [Comment mon système se met à jour ?](#comment-mon-système-se-met-à-jour-)
 - [Comment afficher ou retirer les informations affichées en haut de l'écran lorsqu'on lance un jeu ?](#comment-afficher-ou-retirer-les-informations-affichées-en-haut-de-lécran-lorsquon-lance-un-jeu-)
-
+- [J’ai un problème avec GLF OS, que faire ?](#jai-un-problème-avec-glf-os-que-faire-)
+- [Je souhaite soumettre une amélioration, comment faire ?](#je-souhaite-soumettre-une-amélioration-comment-faire-)
+- [Où trouver les informations sur les dernières nouveautés ?](#où-trouver-les-informations-sur-les-dernières-nouveautés-)
 
 ## Qu’est-ce que GLF OS ?
 
