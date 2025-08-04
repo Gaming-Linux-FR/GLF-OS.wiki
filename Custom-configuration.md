@@ -5,7 +5,7 @@ Si la configuration actuelle et les flatpaks ne répondent pas entièrement à v
 
 Voici un exemple pratique, nous allons ajouter google chrome. 
 
-L'option permettant d'installer google chrome est `pkgs.google-chrome` trouvable ici (https://search.nixos.org/packages?channel=25.05&from=0&size=50&sort=relevance&type=packages&query=google-chrome)
+L'option permettant d'installer google chrome est `pkgs.google-chrome` trouvable ici https://search.nixos.org/packages?channel=25.05&from=0&size=50&sort=relevance&type=packages&query=google-chrome
 
 **Ouvrez** le fichier `/etc/nixos/customConfig/default.nix`
 
