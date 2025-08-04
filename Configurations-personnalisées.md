@@ -3,15 +3,13 @@
 **GLF-OS** fournit un espace pour ajouter vos configurations personnalisés dans `/etc/nixos/customConfig/default.nix`
 Si la configuration actuelle et les flatpaks ne répondent pas entièrement à vos besoins, vous avez la possibilité de modifier la configuration. 
 
-Voici un exemple pratique, nous allons ajouter zsh. 
+Voici un exemple pratique, nous allons ajouter google chrome. 
 
-L'option permettant d'installer zsh est `programs.zsh.enable` ([doc](https://search.nixos.org/options?channel=25.05&from=0&size=50&sort=relevance&type=packages&query=programs.zsh)).
+L'option permettant d'installer google chrome est `pkgs.google-chrome` trouvable ici https://search.nixos.org/packages?channel=25.05&from=0&size=50&sort=relevance&type=packages&query=google-chrome
 
-**Ouvrez** le fichier `/etc/nixos/customConfig/default.nix`
+1- **Ouvrez** le fichier `/etc/nixos/customConfig/default.nix` l'outil _Éditeur de texte_ de Gnome fera l'affaire.
 
-```bash
-sudo nano /etc/nixos/customConfig/default.nix
-```
+2 -**Ajoutez** `pkgs.google-chrome` en dessous du commentaire **# Add your stable apps here (exemple: pkgs.btop)**
 
 ```nix
 {
@@ -25,7 +23,7 @@ sudo nano /etc/nixos/customConfig/default.nix
 {
   environment.systemPackages = [
   # Add your stable apps here (exemple: pkgs.btop)
-
+    pkgs.google-chrome
 
 
   # Add your unstable apps here (exemple: pkgs-unstable.btop)
@@ -39,7 +37,15 @@ sudo nano /etc/nixos/customConfig/default.nix
 }
 ```
 
-Si nous rajoutons l'option zsh : 
+3- **Sauvegardez** votre fichier avec `CTRL+S`, le mot de passe root sera demandé.
+
+4- **Exécutez la commande** avec le terminal :
+
+```nix
+glf-switch
+```
+
+Si maintenant vous souhaitez ouvrir des ports particulier dans le parefeu c'est dans la partie configuration du même fichier `/etc/nixos/customConfig/default.nix` que cela se passe.
 
 
 ```nix
@@ -54,7 +60,7 @@ Si nous rajoutons l'option zsh :
 {
   environment.systemPackages = [
   # Add your stable apps here (exemple: pkgs.btop)
-
+    pkgs.google-chrome
 
 
   # Add your unstable apps here (exemple: pkgs-unstable.btop)
@@ -64,12 +70,14 @@ Si nous rajoutons l'option zsh :
 
 
   # Add your custom configuration here ↓
-  programs.zsh.enable = true;
+  networking.firewall.allowedTCPPortRanges = [
+    { from = 51413; to = 51413; }
+  ];
 
 }
 ```
 
-Sauvegardez votre fichier avec `CTRL+O`, `ENTER`, puis quittez avec `CTRL+X`, `ENTER`.
+Sauvegardez votre fichier avec `CTRL+S`, le mot de passe root sera demandé.
 
 **Exécutez la commande**:
 
