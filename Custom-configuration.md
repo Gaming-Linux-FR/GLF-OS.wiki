@@ -7,12 +7,12 @@ Voici un exemple pratique, nous allons ajouter google chrome.
 
 L'option permettant d'installer google chrome est `pkgs.google-chrome` trouvable ici https://search.nixos.org/packages?channel=25.05&from=0&size=50&sort=relevance&type=packages&query=google-chrome
 
-**Ouvrez** le fichier `/etc/nixos/customConfig/default.nix`
+1- **Ouvrez** le fichier `/etc/nixos/customConfig/default.nix`
 
 ```bash
 sudo nano /etc/nixos/customConfig/default.nix
 ```
-**Ajoutez** pkgs.google-chrome en dessous du commentaire # Add your stable apps here (exemple: pkgs.btop)
+2 -**Ajoutez** pkgs.google-chrome en dessous du commentaire # Add your stable apps here (exemple: pkgs.btop)
 
 ```nix
 {
@@ -40,8 +40,8 @@ sudo nano /etc/nixos/customConfig/default.nix
 }
 ```
 
-**Sauvegardez** votre fichier avec `CTRL+O`, `ENTER`, puis quittez avec `CTRL+X`, `ENTER`.
-**Exécutez la commande**:
+3- **Sauvegardez** votre fichier avec `CTRL+O`, `ENTER`, puis quittez avec `CTRL+X`, `ENTER`.
+4- **Exécutez la commande**:
 
 ```nix
 glf-switch
