@@ -33,7 +33,7 @@
 
 À présent, vous êtes prêt à installer GLF-OS. 🎉
 
-## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/installation.svg" width="32"> Installation
+## 📦 Installation
 
 > [!IMPORTANT]
 > - GLF-OS ne prend pas en charge `secureboot` pour le moment, vous devrez le désactiver avant l'installation auquel cas, vous aurez des difficultés à démarrer l'iso d'installation.
