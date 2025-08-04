@@ -62,7 +62,7 @@ Si maintenant vous souhaitez ouvrir des ports particulier dans le parefeu c'est 
 {
   environment.systemPackages = [
   # Add your stable apps here (exemple: pkgs.btop)
-
+    pkgs.google-chrome
 
 
   # Add your unstable apps here (exemple: pkgs-unstable.btop)
