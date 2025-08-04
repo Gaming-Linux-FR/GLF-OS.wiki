@@ -77,7 +77,7 @@ Si maintenant vous souhaitez ouvrir des ports particulier dans le parefeu c'est 
 }
 ```
 
-Sauvegardez votre fichier avec `CTRL+O`, `ENTER`, puis quittez avec `CTRL+X`, `ENTER`.
+Sauvegardez votre fichier avec `CTRL+S`, le mot de passe administrateur sera demandé.
 
 **Exécutez la commande**:
 
