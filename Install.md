@@ -49,7 +49,7 @@ Now you are ready to install GLF-OS. 🎉
 1. **Startup menu**: A menu will appear. Stay on the first option. If you have more than 16GB of RAM, you can load the ISO into RAM using the **copytoram** option.
 2. **Internet connection**: If you are using Wi-Fi, connect by clicking on the top right of the screen, then select “Wi-Fi” and connect to your network.
 
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/assistant.svg" width="24"> Installation wizard
+### 🪄 Installation wizard
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/01.png">
 > <b>Language</b> : Select your language.
