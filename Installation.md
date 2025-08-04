@@ -3,7 +3,7 @@
 
 # 📋 Pré-requis
 
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> Une clé USB d'une capacité minimale de 8 Go.
+- <img width="32" alt="usbKey" src="https://github.com/user-attachments/assets/c3692388-7d8f-4c59-8745-3bd5851b7932"/> Une clé USB d'une capacité minimale de 8 Go.
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/balenaEtcher.png" width="32"> [balenaEtcher](https://etcher.balena.io/#download-etcher)
 
 > [!CAUTION]
@@ -20,7 +20,7 @@
 1. Téléchargez le fichier de checksum depuis l'un des liens de téléchargement.
 2. Utilisez un outil de vérification de checksum pour comparer le fichier téléchargé avec le checksum fourni.
 
-## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> Rendre l'USB bootable
+## <img width="32" alt="usbKey" src="https://github.com/user-attachments/assets/c3692388-7d8f-4c59-8745-3bd5851b7932"/> Rendre l'USB bootable
 
 > [!IMPORTANT]
 > Nous proposons ci-dessous un résumé des étapes. Si vous souhaitez plus de détails à ce sujet, vous pouvez consulter [ce tuto](https://codeberg.org/Gaming-Linux-FR/usb-bootable).
