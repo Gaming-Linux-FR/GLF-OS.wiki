@@ -82,7 +82,7 @@
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/10.png">
 
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/end.svg" width="32"> Finalisation
+### ✅ Finalisation
 
 1. **Redémarrage** : À la fin de l'installation, redémarrez votre ordinateur.
 2. **Retirez la clé USB** : Après l'apparition d'un écran noir, retirez la clé USB.
