@@ -20,7 +20,7 @@
 1. Téléchargez le fichier de checksum depuis l'un des liens de téléchargement.
 2. Utilisez un outil de vérification de checksum pour comparer le fichier téléchargé avec le checksum fourni.
 
-## <img width="28" alt="usbKey" src="https://github.com/user-attachments/assets/deffde6b-f23c-4c0b-b94f-78379e2612ca" /> Rendre l'USB bootable
+## <img width="32" alt="usbKey" src="https://github.com/user-attachments/assets/deffde6b-f23c-4c0b-b94f-78379e2612ca" /> Rendre l'USB bootable
 
 > [!IMPORTANT]
 > Nous proposons ci-dessous un résumé des étapes. Si vous souhaitez plus de détails à ce sujet, vous pouvez consulter [ce tuto](https://codeberg.org/Gaming-Linux-FR/usb-bootable).
