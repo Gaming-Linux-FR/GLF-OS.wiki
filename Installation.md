@@ -39,13 +39,13 @@
 > - GLF-OS ne prend pas en charge `secureboot` pour le moment, vous devrez le désactiver avant l'installation auquel cas, vous aurez des difficultés à démarrer l'iso d'installation.
 > - Les systèmes BIOS (legacy) et UEFI sont pris en charge.
 
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/boot.svg" width="24"> Démarrage depuis l'USB
+### 🚀 Démarrage depuis l'USB
 
 1. **Redémarrez votre ordinateur** : Éteignez puis rallumez votre ordinateur.
 2. **Accédez au menu de démarrage** : Appuyez sur la touche correspondante à votre constructeur pour accéder au menu de démarrage (voir [tableau des touches](https://www.malekal.com/liste-touches-acces-bios-boot-menu-constructeur/)).
 3. **Sélectionnez votre clé USB** : Choisissez votre clé USB comme périphérique de démarrage.
    
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/settings.svg" width="24"> Configuration initiale
+### ⚙️ Configuration initiale
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/00.png">
 
