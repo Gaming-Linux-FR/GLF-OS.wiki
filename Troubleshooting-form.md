@@ -20,10 +20,10 @@ nix-shell -p pciutils util-linux inxi gawk --run '
 echo -e "\n--- Infos ---" 
 inxi -M 
 echo -e "\n--- CPU ---" 
-lscpu | grep -E "(Architecture|CPU op-mode|Vendor ID|Model name|Mode\(s\) opératoire\(s\) des processeurs|Identifiant constructeur|Nom de modèle)" | awk "{print \$0}" 
+lscpu | grep -E "(Architecture|CPU op-mode|Vendor ID|Model name|Processor operating mode(s)|Manufacturer ID|Model name)" | awk "{print \$0}" 
 echo -e "\n--- GPU ---" 
 lspci | grep -E "VGA|3D" 
-echo -e "\n--- Disque ---" 
+echo -e "\n--- Disk ---" 
 df -h 
 echo -e "\n--- RAM ---" 
 free -h
