@@ -12,10 +12,10 @@
 
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="32"> Une image ISO GLF OS, téléchargeable depuis [notre site web](https://www.gaminglinux.fr/glf-os/#brxe-rwextw).
 
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/computer.svg" width="32"> Un ordinateur répondant à la [configuration minimale](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configuration-mat%C3%A9rielle-minimale).
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/network.svg" width="32"> Une connexion internet.
+- 🖥️ Un ordinateur répondant à la [configuration minimale](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configuration-mat%C3%A9rielle-minimale).
+- 🌐 Une connexion internet.
 	
-## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/checksum.svg" width="32"> Vérification du Checksum (Optionnel mais recommandé)
+## 🫆 Vérification du Checksum (Optionnel mais recommandé)
 
 1. Téléchargez le fichier de checksum depuis l'un des liens de téléchargement.
 2. Utilisez un outil de vérification de checksum pour comparer le fichier téléchargé avec le checksum fourni.
