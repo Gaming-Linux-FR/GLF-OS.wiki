@@ -10,12 +10,12 @@
 > We recommend using balenaEtcher instead of Ventoy when flashing the ISO.
 > Using Ventoy sometimes seems to block the installation ISO at “step 1” of the boot process, but this is not systematic or specific to GLF-OS
 
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="32"> A GLF OS ISO image, downloadable from [our website](https://www.gaminglinux.fr/glf-os/en/#brxe-arynvx).
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="24"> A GLF OS ISO image, downloadable from [our website](https://www.gaminglinux.fr/glf-os/en/#brxe-arynvx).
 
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/computer.svg" width="32"> A computer that meets the [minimum requirements](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/minimalConfiguration).
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/network.svg" width="32"> An internet connection.
+- 🖥️ A computer that meets the [minimum requirements](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/minimalConfiguration).
+- 🌐 An internet connection.
 	
-## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/checksum.svg" width="32"> Checksum Verification (Optional but recommended)
+## 🫆 Checksum Verification (Optional but recommended)
 
 1. Download the checksum file from one of the download links.
 2. Use a checksum verification tool to compare the downloaded file with the provided checksum.
@@ -36,7 +36,7 @@ Now you are ready to install GLF-OS. 🎉
 > - GLF-OS does not currently support `secureboot`. You will need to disable it before installation, otherwise you will have difficulty booting the installation ISO.
 > - BIOS (legacy) and UEFI systems are supported.
 
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/boot.svg" width="24"> Booting from USB
+### 🚀 Booting from USB
 
 1. **Restart your computer**: Turn off your computer and then turn it back on.
 2. **Access the startup menu**: Press the key corresponding to your manufacturer to access the startup menu (see [key table FR website](https://www.malekal.com/liste-touches-acces-bios-boot-menu-constructeur/)).
@@ -79,7 +79,7 @@ Now you are ready to install GLF-OS. 🎉
 
 > <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/10.png">
 
-### <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/end.svg" width="32"> Finalization
+### ✅ Finalization
 
 1. **Restart**: At the end of the installation, restart your computer.
 2. **Remove the USB drive**: After a black screen appears, remove the USB drive.
