@@ -11,4 +11,6 @@ Au prochain redémarrage, le système basculera sur une nouvelle image avec les 
 
 Les nouveautés dans GLF OS sont intégrées tous les 3 mois. Entre deux cycles, les mises à jour proposeront principalement des correctifs ou mises à jour de sécurité.
 
+<p align="center">
 <img width="960" height="540" alt="Update_GLF_OS" src="https://github.com/user-attachments/assets/fca98b87-544e-441a-9da0-ed1399425079" />
+</p>
