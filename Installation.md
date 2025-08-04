@@ -22,6 +22,9 @@
 
 ## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> Rendre l'USB bootable
 
+> [!IMPORTANT]
+> Nous proposons ci-dessous un résumé des étapes. Si vous souhaitez plus de détails à ce sujet, vous pouvez consulter [ce tuto](https://codeberg.org/Gaming-Linux-FR/usb-bootable).
+
 1. **Branchez votre USB** : Insérez la clé USB dans votre ordinateur.
 2. **Ouvrez balenaEtcher** : Lancez l'application Balena Etcher.
 3. **Sélectionnez l'ISO** : Cliquez sur **Flash from file**, puis sélectionnez l'ISO GLF-OS.
