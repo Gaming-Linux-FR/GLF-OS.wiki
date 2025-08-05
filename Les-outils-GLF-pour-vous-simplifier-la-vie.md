@@ -1,6 +1,6 @@
 Vous trouverez sur cette page, tous les outils mis à disposition par GLF pour simplifier de nombreuses actions.
 
-## Nix Disk
+## Gérer vos disques avec Nix Disk
 
 GLF OS est fournit avec un outil de gestion de disques.
 Vous pourrez monter vos disques secondaires via une interface graphique.
