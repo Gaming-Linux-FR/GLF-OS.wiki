@@ -56,3 +56,5 @@
 2. **Retirez la clé USB** : Après l'apparition d'un écran noir, retirez la clé USB.
 
 Félicitations, vous avez installé GLF-OS avec succès ! 🎉
+
+Nous avons préparé [un tour d'horizon](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Premier-contact) des fonctionnalités de GLF-OS
