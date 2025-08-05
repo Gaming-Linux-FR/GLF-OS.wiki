@@ -1,7 +1,8 @@
 # 🇫🇷
 * [**Accueil**](https://github.com/Gaming-Linux-FR/GLF-OS/wiki)
-* **Documentation**
+* **Installation**
   - [Configuration matérielle minimale](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configuration-mat%C3%A9rielle-minimale)
+  - [Télécharger et préparer le média](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/T%C3%A9l%C3%A9charger-et-pr%C3%A9parer-le-m%C3%A9dia)
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation)  
 * **Tours d'horizon**
   - [Premier contact](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Premier-contact)
