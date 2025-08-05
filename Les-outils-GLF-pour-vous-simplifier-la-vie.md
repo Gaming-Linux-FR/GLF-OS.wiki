@@ -1,5 +1,12 @@
 Vous trouverez sur cette page, tous les outils mis à disposition par GLF pour simplifier de nombreuses actions.
 
+## Installer des applications grâce à Easy Flatpak
+
+GLF OS possède la logithèque EasyFlatpak qui vous permet d'installer vos logiciels au format flatpak en quelques clics.
+
+Il est également possible d'installer plusieurs applications en une seule fois.
+Nous avons aussi créé des groupes d'application classés par thème : Gaming, Créations graphiques et Développement logiciel.
+
 ## Gérer vos disques avec Nix Disk
 
 GLF OS est fournit avec un outil de gestion de disques.
