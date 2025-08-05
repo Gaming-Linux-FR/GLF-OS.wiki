@@ -1,10 +1,5 @@
-1. **Branchez votre USB** : Insérez la clé USB dans votre ordinateur.
-2. **Ouvrez balenaEtcher** : Lancez l'application Balena Etcher.
-3. **Sélectionnez l'ISO** : Cliquez sur **Flash from file**, puis sélectionnez l'ISO GLF-OS.
-4. **Sélectionnez la clé USB** : Cliquez sur **Select target**, puis choisissez votre clé USB.
-5. **Flashez l'ISO** : Cliquez sur **Flash!** et attendez la fin de l'opération.
-
-À présent, vous êtes prêt à installer GLF-OS. 🎉
+>[!WARNING]
+> Cette page est en travaux et peut être incomplète.
 
 ## 📦 Installation
 
