@@ -38,7 +38,7 @@
   - [Error with Nvidia after update](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Error-with-Nvidia--after-update)
   - [Error with Nvidia driver for old gpu](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Error-with-Nvidia-driver-for-old-gpu)
 * **Development**
-  - [How contribute](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/How-contribute)
+  - [How to contribute](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/How-to-contribute)
   - [Common issue](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Common-issue)
 * [**F.A.Q.**](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/F.A.Q)
 * [**Roadmap**](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Roadmap_EN)
