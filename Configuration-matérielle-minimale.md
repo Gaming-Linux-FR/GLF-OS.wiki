@@ -1,5 +1,3 @@
-# Configuration matérielle minimale
-
 Pour garantir une expérience optimale avec notre distribution, votre machine doit répondre aux spécifications minimales suivantes :
 
 ## Spécifications Requises
