@@ -1,5 +1,3 @@
-# Configurations personnalisées
-
 **GLF-OS** fournit un espace pour ajouter vos configurations personnalisés dans `/etc/nixos/customConfig/default.nix`
 Si la configuration actuelle et les flatpaks ne répondent pas entièrement à vos besoins, vous avez la possibilité de modifier la configuration. 
 
