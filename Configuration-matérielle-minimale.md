@@ -14,3 +14,5 @@ Pour garantir une expérience optimale avec notre distribution, votre machine do
 
 > [!CAUTION]
 > Les configurations inférieures peuvent fonctionner dans certains cas, mais **ne sont pas officiellement prises en charge**. 
+
+Une fois cette vérification effectuée, il vous faudra [préparer votre support d'installation.](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/T%C3%A9l%C3%A9charger-et-pr%C3%A9parer-le-m%C3%A9dia)
