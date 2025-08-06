@@ -1,7 +1,7 @@
 # Formulaire de dépannage pour les utilisateurs de GLF-OS
 
 Ce formulaire est conçu pour aider l'utilisateur à fournir des informations clairs et pertinentes pour la ou les personnes qui lui viennent en aide de sorte que ce dernier puisse se concentrer sur la résolution du problème.
-Nous ne demandons aucune informations sensible ou personnelle. 
+Nous ne demandons aucune information sensible ou personnelle. 
 
 
 ## 1. Description du problème: 
