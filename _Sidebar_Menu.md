@@ -33,7 +33,7 @@
   - [First overview](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/First-overview)
   - [GLF Tools]()  
   - [About update](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/About-update)
-  - [GLF Commands]()
+  - [GLF Commands](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/GLF-Commands)
   - [Custom configuration](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Custom-configuration)
 * **Support**
   - [Troubleshooting form](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Troubleshooting-form)
