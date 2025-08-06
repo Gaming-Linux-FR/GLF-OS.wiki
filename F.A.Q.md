@@ -1,4 +1,4 @@
-- [What is GLF OS?]()
+- [What is GLF OS?](#what-is-glf-os-)
 - [Do you plan to offer a completely offline installation?](#do-you-plan-to-offer-a-completely-offline-installation-)
 - [I want to install GLF OS on my PC. How do I do that?](#i-want-to-install-glf-os-on-my-pc-how-do-i-do-that-)
 - [How long does installation take on average?](#how-long-does-installation-take-on-average-)
