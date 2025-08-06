@@ -30,7 +30,9 @@ Non, nous utilisons une fonctionnalité de NixOS appelé *Flocon* qui a besoin d
 
 ## Je souhaite installer GLF OS sur mon PC, comment dois-je procéder ?
 
-Toutes les étapes pour installer GLF OS sont décrites [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation).
+1. Vérifier que votre PC répond à la configuration requise disponible [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configuration-mat%C3%A9rielle-minimale).
+1. Créer une clé USB bootable comme expliqué [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/T%C3%A9l%C3%A9charger-et-pr%C3%A9parer-le-m%C3%A9dia).
+1. Suivre toutes les étapes pour installer GLF OS décrites [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation).
 
 ## Quelle est la durée moyenne de l'installation ?
 
@@ -68,6 +70,8 @@ A ce stable, il n'est pas prévu l'ajout d'autres environnements de bureau.
 ## Je viens d'installer GLF OS et la logithèque n'est pas présente. Que faire ?
 
 La logithèque que nous proposons est Easy Flatpak et elle est fournie en flatpak. Son installation a lieu après l'installation du système et elle peut mettre plusieurs dizaines de minutes à remonter en fonction de votre connexion.
+
+Plus d'informations à ce sujet [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/EasyFlatpak-n'est-pas-install%C3%A9).
 
 ## Puis-je passer GLF OS en "unstable" ? 
 
@@ -138,20 +142,14 @@ Si vous avez déjà installé la version stable, vous pouvez passer sur la versi
 
 ## Comment mon système se met à jour ? 
 
-Les mises à jour sont automatiques, un petit programme se lance dans les 5 minutes suivant le démarrage de votre ordinateur. Si une mise à jour est à appliquer, une notification apparaîtra. Il vous faudra redémarrer votre système pour l'appliquer.
-
-Il est également possible de vérifier et d'appliquer manuellement les mises à jour via les commandes suivantes :
-
-- `glf-update` : Permet de mettre à jour les dépôts
-- `glf-build` : Teste la mise à jour
-- `glf-boot` : Applique la mise à jour
+Les mises à jour sont automatiques sur GLF OS. Pour plus d'informations sur leur fonctionnement, rendez-vous [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/A-propos-des-mise-%C3%A0-jour).
 
 > [!IMPORTANT]
 > Un redémarrage régulier est conseillé pour l'application de l'ensemble des mises à jour.
 
 ## Comment afficher ou retirer les informations affichées en haut de l'écran lorsqu'on lance un jeu ?
 
-Un outil graphique nommé Mangohud Presets est mis à votre disposition pour cela.
+Un outil graphique nommé Mangohud Presets est mis à votre disposition pour cela. Plus d'informations [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Les-outils-GLF-pour-vous-simplifier-la-vie#afficher-des-stats-sur-lutilisation-de-votre-mat%C3%A9riel-en-jeu).
 
 ## J’ai un problème avec GLF OS, que faire ?
 
