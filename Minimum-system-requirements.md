@@ -13,3 +13,5 @@ To ensure an optimal experience with our distribution, your machine must meet th
 
 > [!CAUTION]
 > Lower configurations may work in some cases, but **are not officially supported**.
+
+Once this verification has been completed, you will need to [prepare your installation media.](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/T%C3%A9l%C3%A9charger-et-pr%C3%A9parer-le-m%C3%A9dia)
