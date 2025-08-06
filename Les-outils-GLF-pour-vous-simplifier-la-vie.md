@@ -7,7 +7,7 @@ GLF OS possède la logithèque EasyFlatpak qui vous permet d'installer vos logic
 Il est également possible d'installer plusieurs applications en une seule fois.
 Nous avons aussi créé des groupes d'application classés par thème : Gaming, Créations graphiques et Développement logiciel.
 
-<img width="1360" height="768" alt="GLF-OS-Beta-Easy-Flatpak" src="https://github.com/user-attachments/assets/7ec2e234-b66f-4a07-8589-7b990964ba4a" />
+<img alt="GLF-OS-Beta-Easy-Flatpak" src="https://github.com/user-attachments/assets/7ec2e234-b66f-4a07-8589-7b990964ba4a" />
 
 ## Gérer vos disques avec Nix Disk
 
