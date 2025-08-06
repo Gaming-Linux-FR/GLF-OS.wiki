@@ -16,7 +16,6 @@
   - [Débugguer la configuration d'un utilisateur à l'aide du flocon](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/D%C3%A9bugguer-la-configuration-d'un-utilisateur-%C3%A0-l'aide-du-flocon)
   - [Erreur avec Nvidia Dynamic Boost](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-Nvidia-Dynamic-Boost)
   - [Erreur avec Nvidia après la mise à jour](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-Nvidia-apr%C3%A8s-la-mise-%C3%A0-jour)
-  - [Erreur de pilote avec un ancien GPU nvidia](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-le-pilote-avec-un-ancien-GPU-Nvidia)
 * **Développement**
   - [Comment contribuer](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Comment-contribuer)
   - [Problèmes courants](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Probl%C3%A8mes-courants)
