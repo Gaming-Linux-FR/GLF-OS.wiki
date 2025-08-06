@@ -206,7 +206,7 @@ git push -uv origin
 Ouvrez la page vers votre fork, un message apparaîtra et vous proposera de contribuer en ouvrant une Pull Request. 
 Cliquez dessus. 
 
-Donner un nom à votre pull request de sorte à expliquer succintement la nature de votre contribution.
+Donner un nom à votre pull request de sorte à expliquer succinctement la nature de votre contribution.
 Ensuite, assurez-vous d'avoir à gauche le dépôt GLF-OS pointant vers `dev` et à droite votre dépôt pointant sur votre nouvelle branche. 
 
 Expliquez dans le message ce que vous avez fait, si une issue lié existe, indiquez-le.
