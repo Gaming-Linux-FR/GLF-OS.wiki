@@ -29,8 +29,7 @@ Si GLF OS est principalement axée sur le Gaming, elle offre aussi des outils po
 
 Cette édition embarque les outils OBS, Kdenlive, GIMP, Audacity et surtout Davinci Resolve (version gratuite ou studio). Pour profiter de cette édition, vous pouvez faire ce choix directement à l'installation de GLF OS ou plus tard graĉe à l'outil "GLF-OS Environment Selection" qui permet de changer d'environnement de bureau et d'édition.
 
-<img alt="GLF-OS-Beta-outil-select-DE" src="https://github.com/user-attachments/assets/29b7c428-9953-4288-9980-c76dfac76dba" />
-
+<img alt="GLF-OS-Beta-Edition" src="https://github.com/user-attachments/assets/740b65e3-ce72-46c3-866a-11c0e60d83a0" />
 
 ## Basculer de Stable à Testing (et vice et versa)
 
