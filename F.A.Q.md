@@ -37,7 +37,7 @@ No, we use a NixOS feature called *Flocon* that requires an internet connection 
 > [!IMPORTANT]
 > Installation time refers to the moment you click **Install**. 
 
-Installation time depends on your bandwidth. For example, with fiber and a recent machine, expect between 8 and 12 minutes.
+Installation time depends on your bandwidth. For example, with fibre-optic Internet and a recent machine, expect the installation to be 8 to 12 minutes long.
 
 ## How much data is downloaded during installation ?
 
