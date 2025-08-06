@@ -20,4 +20,4 @@ Several tools are available for your everyday needs, such as:
 - A software library
 - A disk manager
 
-And many more to discover [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Les-outils-GLF-pour-vous-simplifier-la-vie)!
+And many more to discover [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/GLF-Tools)!
