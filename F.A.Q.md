@@ -14,7 +14,7 @@
 - [I want to submit an improvement, how do I do that?](#I-want-to-submit-an-improvement-how-do-I-do-that-)
 - [Where can I find information about the latest news?](#where-can-I-find-information-about-the-latest-news-)
 
-## What is GLF OS?
+## What is GLF OS ?
 
 GLF OS is the name of one of the craziest projects undertaken by the Gaming Linux Fr community.
 This project consists of creating an operating system based on strict specifications and 100% developed by the community for the community.
@@ -22,11 +22,11 @@ This project consists of creating an operating system based on strict specificat
 > [!IMPORTANT]
 > Please note that secureboot must be disabled for GLF-OS to work.
 
-## Do you plan to offer a completely offline installation?
+## Do you plan to offer a completely offline installation ?
 
 No, we use a NixOS feature called *Flocon* that requires an internet connection to work. 
 
-## I want to install GLF OS on my PC. How do I do that?
+## I want to install GLF OS on my PC. How do I do that ?
 
 1. Check that your PC meets the system requirements available [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configuration-mat%C3%A9rielle-minimale).
 1. Create a bootable USB drive as explained [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/T%C3%A9l%C3%A9charger-et-pr%C3%A9parer-le-m%C3%A9dia).
