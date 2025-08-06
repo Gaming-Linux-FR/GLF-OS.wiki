@@ -1,4 +1,4 @@
-## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/installation.svg" width="32"> Installation
+## 📦 Installation
 
 > [!IMPORTANT]
 > - GLF-OS does not currently support `secureboot`. You will need to disable it before installation, otherwise you will have difficulty booting the installation ISO.
