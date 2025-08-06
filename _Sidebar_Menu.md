@@ -27,7 +27,7 @@
 * [**Home**](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Home_EN)
 * **Installation**
   - [Minimum system requirements](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Minimum-system-requirements)
-  - [Download and prepare the media]()
+  - [Download and prepare the media](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Download-and-prepare-the-media)
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Install)
 * **Overview**
   - [First overview](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/First-overview)
