@@ -25,7 +25,7 @@ Cet situation implique deux problèmes :
 - Puisque l'utilisateur utilise une ancienne version (`470`), il doit désactiver l'option `hardware.nvidia.dynamicBoost.enable` qui inclut la fonctionnalité `Dynamic Boost`
 uniquement disponible à partir du pilote `560` et plus, cette option est activé par défaut avec GLF-OS. 
 
-Dans la confiuration, ça corresponds à : 
+Dans la configuration, ça corresponds à : 
 
 ```nix
 hardware.nvidia.package = lib.mkForce config.boot.kernelPackages.nvidiaPackages.legacy_470;
