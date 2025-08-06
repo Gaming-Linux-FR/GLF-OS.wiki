@@ -28,4 +28,4 @@
 4. **Select the USB drive**: Click **Select target**, then choose your USB drive.
 5. **Flash the ISO**: Click **Flash!** and wait for the operation to complete.
 
-Now you are ready to install GLF-OS. 🎉
+Now you are ready to [install](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Install) GLF-OS. 🎉
