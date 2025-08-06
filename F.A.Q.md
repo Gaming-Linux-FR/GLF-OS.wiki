@@ -47,7 +47,7 @@ However, please note that the boot loader (*grub*) is downloaded during installa
 
 We have observed a minimum of **500MB** downloaded during installation.
 
-## Downloading is slow during installation ! 
+## Downloading is slow during installation !
 
 The sources distributing the package build cache can sometimes be slowed down during the day depending on traffic. 
 
