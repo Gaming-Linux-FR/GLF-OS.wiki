@@ -9,7 +9,7 @@ Nous avons aussi créé des groupes d'application classés par thème : Gaming, 
 
 <img alt="GLF-OS-Beta-Easy-Flatpak" src="https://github.com/user-attachments/assets/7ec2e234-b66f-4a07-8589-7b990964ba4a" />
 
-## Gérer vos disques avec Nix Disk
+## Gérer vos disques avec Nix Disk Manager
 
 GLF OS est fournit avec un outil de gestion de disques.
 Vous pourrez monter vos disques secondaires via une interface graphique.
