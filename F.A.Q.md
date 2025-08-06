@@ -39,37 +39,37 @@ No, we use a NixOS feature called *Flocon* that requires an internet connection 
 
 Installation time depends on your bandwidth. For example, with fibre-optic Internet and a recent machine, expect the installation to be 8 to 12 minutes long.
 
-## How much data is downloaded during installation ?
+## How much data is being downloaded during installation ?
 
 We provide all compiled binaries in the ISO. As a result, most packages do not need to be downloaded during installation.
 
-However, please note that the boot loader (*grub*) is downloaded during installation.
+However, please note that the boot loader (*grub*) is being downloaded during installation.
 
 We have observed a minimum of **500MB** downloaded during installation.
 
 ## Downloading is slow during installation !
 
-The sources distributing the package build cache can sometimes be slowed down during the day depending on traffic. 
+The servers distributing the package build cache (known as *Cachix*) can sometimes be slowed down during the day depending on current traffic. 
 
 ## My installation is stuck at 46% ! 
 
-Due to the nature of Nix, the calamares installer does not receive information about the progress of the download, package compilation, etc. 
-Thus, the progress bar appears to be stuck at 46% but is not.
+Due to the nature of Nix, the calamares installer does not receive any information about the download progress, package compiling, etc. 
+Thus, the progress bar appears to be stuck at 46% while the installation is not.
 You can click on the small magnifying glass at the bottom right of the installer to see what is happening.
 
 > [!IMPORTANT]
 > This display issue is not directly our responsibility; it is also present with NixOS. 
 > We do not intend to fix it, as the low added value compared to the enormous amount of work involved is not worth the investment.
 
-## I only see GNOME and KDE as desktop environment choices. Do you intend to support other environments ? 
+## I only see GNOME and KDE as desktop environment choices. Do you intend to support other desktop environments ? 
 
-At this stable release, there are no plans to add other desktop environments.
+As of this stable release, there are no plans to add other desktop environments.
 
-## I just installed GLF OS and the software center is not there. What should I do ?
+## I've just installed GLF OS and the software center is not there. What should I do ?
 
-The software library we offer is Easy Flatpak and it is provided in flatpak. It is installed after the system installation and may take several tens of minutes to download depending on your connection.
+The software library we offer on GLF-OS is *Easy Flatpak* and it is provided in flatpak. It is installed right after the system installation and may take several tens of minutes to download depending on your connection.
 
-More information on this subject [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/EasyFlatpak-n'est-pas-install%C3%A9).
+More information about this [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/EasyFlatpak-n'est-pas-install%C3%A9).
 
 ## Can I switch GLF OS to “unstable” ?
 
