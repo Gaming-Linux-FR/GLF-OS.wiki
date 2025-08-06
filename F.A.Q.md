@@ -65,7 +65,7 @@ You can click on the small magnifying glass at the bottom right of the installer
 
 At this stable release, there are no plans to add other desktop environments.
 
-## I just installed GLF OS and the software library is not there. What should I do ?
+## I just installed GLF OS and the software center is not there. What should I do ?
 
 The software library we offer is Easy Flatpak and it is provided in flatpak. It is installed after the system installation and may take several tens of minutes to download depending on your connection.
 
