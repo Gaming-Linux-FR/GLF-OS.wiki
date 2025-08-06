@@ -53,3 +53,5 @@
 2. **Remove the USB drive**: After a black screen appears, remove the USB drive.
 
 Congratulations, you have successfully installed GLF-OS! 🎉
+
+We have prepared [an overview](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/First-overview) of the features of GLF-OS.
