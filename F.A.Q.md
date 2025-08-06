@@ -17,10 +17,10 @@
 ## What is GLF OS ?
 
 GLF OS is the name of one of the craziest projects undertaken by the Gaming Linux Fr community.
-This project consists of creating an operating system based on strict specifications and 100% developed by the community for the community.
+This project consists in creating an operating system based on strict specifications, and fully developed by the community, for the community.
 
 > [!IMPORTANT]
-> Please note that secureboot must be disabled for GLF-OS to work.
+> Please note that secureboot must be disabled for GLF-OS to work for now.
 
 ## Do you plan to offer a completely offline installation ?
 
