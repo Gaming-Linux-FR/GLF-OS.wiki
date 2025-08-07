@@ -9,7 +9,7 @@
 - [I just installed GLF OS and the software center is not there. What should I do ?](#ive-just-installed-glf-os-and-the-software-center-is-not-there-what-should-i-do-)
 - [Can I switch GLF OS to “unstable” ?](#can-i-switch-glf-os-to-unstable-)
 - [How does my system update ?](#how-does-my-system-update-)
-- [How do I display or remove the information displayed at the top of the screen when launching a game ?](#how-do-i-display-or-remove-the-information-displayed-at-the-top-of-the-screen-when-launching-a-game-)
+- [How can I display or remove the information displayed at the top of the screen when launching a game ?](#how-can-i-display-or-remove-the-information-displayed-at-the-top-of-the-screen-when-launching-a-game-)
 - [I have a problem with GLF OS, what should I do ?](#I-have-a-problem-with-glf-os-what-should-I-do-)
 - [I want to submit an improvement, how do I do that ?](#I-want-to-submit-an-improvement-how-do-I-do-that-)
 - [Where can I find information about the latest news ?](#where-can-I-find-information-about-the-latest-news-)
