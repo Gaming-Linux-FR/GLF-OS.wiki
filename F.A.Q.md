@@ -29,8 +29,8 @@ No, we use a NixOS feature called *Flocon* that requires an internet connection 
 ## I want to install GLF OS on my PC. How do I do that ?
 
 1. Check that your PC meets the system requirements available [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Minimum-system-requirements).
-1. Create a bootable USB drive as explained [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/T%C3%A9l%C3%A9charger-et-pr%C3%A9parer-le-m%C3%A9dia).
-1. Follow all the steps to install GLF OS described [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation).
+1. Create a bootable USB drive as explained [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Download-and-prepare-the-media).
+1. Follow all the steps to install GLF OS described [here](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Install).
 
 ## How long does installation take on average ?
 
