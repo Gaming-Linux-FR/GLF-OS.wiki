@@ -25,9 +25,14 @@ Mangohud préinstallé et configurable grâce à notre outil maison "GLF-OS Mong
 
 ## Outil pour changer de version / édition
 
-Si GLF OS est principalement axée sur le Gaming, elle offre aussi des outils pour les créateurs de contenus avec son édition Studio !
+Si GLF OS est principalement axée sur le Gaming, elle offre aussi, par exemple, des outils pour les créateurs de contenus avec son édition Studio !
 
-Cette édition embarque les outils OBS, Kdenlive, GIMP, Audacity et surtout Davinci Resolve (version gratuite ou studio). Pour profiter de cette édition, vous pouvez faire ce choix directement à l'installation de GLF OS ou plus tard grâce à l'outil "GLF-OS Environment Selection" qui permet de changer d'environnement de bureau et d'édition.
+  - **Mini** : La base et outils GLF OS, les drivers graphiques installés (Nvidia inclus) et Firefox
+  - **Standard** : fournit en plus Lutris, Heroic Games Launcher, Steam, OpenRGB et LibreOffice.
+  - **Studio** : Fournit en plus Kdenlive, OBS, GIMP, Audacity, Freetube, Blender et Davinci Resolve (version gratuite)
+  - **Studio Pro** : Idem que la studio mais avec la version pro de Davinci Resolve (licence payante)
+
+Vous pouvez faire ce choix directement à l'installation de GLF OS ou plus tard grâce à l'outil "GLF-OS Environment Selection" qui permet de changer d'environnement de bureau et d'édition.
 
 <img alt="GLF-OS-Beta-Edition" src="https://github.com/user-attachments/assets/740b65e3-ce72-46c3-866a-11c0e60d83a0" />
 
