@@ -6,7 +6,7 @@
 - [Downloading is slow during installation !](#downloading-is-slow-during-installation-)
 - [My installation is stuck at 46% !](#my-installation-is-stuck-at-46-)
 - [I only see GNOME and KDE as desktop environment choices. Do you plan to support other environments ?](#i-only-see-gnome-and-kde-as-desktop-environment-choices-do-you-intend-to-support-other-desktop-environments-)
-- [I just installed GLF OS and the software center is not there. What should I do ?](#i-just-installed-glf-os-and-the-software-center-is-not-there-what-should-i-do-)
+- [I just installed GLF OS and the software center is not there. What should I do ?](#ive-just-installed-glf-os-and-the-software-center-is-not-there-what-should-i-do-)
 - [Can I switch GLF OS to “unstable” ?](#can-i-switch-glf-os-to-unstable-)
 - [How does my system update ?](#how-does-my-system-update-)
 - [How do I display or remove the information displayed at the top of the screen when launching a game ?](#how-do-i-display-or-remove-the-information-displayed-at-the-top-of-the-screen-when-launching-a-game-)
