@@ -1,16 +1,16 @@
 > [!WARNING]
 > - Cette documentation est en cours de rédaction et est sujet aux changements.
 
-# GLF-OS
+# GLF OS
 
-Gaming Linux Fr est une communauté de passionnés articulée autour d'un Discord, d'un site web et de la chaîne Youtube de Vinceff.
-Aujourd'hui, nous sommes la première communauté francophone dédiée au jeu vidéo sur Linux.
+GLF OS est une distribution Linux basée sur NixOS et pensée et développée par la communauté francophone appelée Gaming Linux FR (GLF).
 
-Nous lançons régulièrement des projets pour améliorer l'accessibilité de Linux. Par exemple, nous avons déjà travaillé sur des scripts pour Arch Linux (Architect) ainsi que sur des applications pour faciliter l'installation des logiciels telles que Easy Flatpak.
+Elle arrive avec que ce que vous aurez besoin pour jouer sur Linux : Steam, Lutris, Heroic Games Launcher, ainsi que MangoHud et un outil pour le configurer. 
 
-Notre communauté réalise également des exercices d'audit, afin de mettre en avant les distributions Linux qui s'approchent le plus de notre vision idéale. Celle-ci étant axée pour les nouveaux venus (installation Out of the box), le multimédia et le gaming et ce dès l'installation.
+GLF OS prend en charge la gestion matérielle des manettes PS5 DualSense, Xbox et 8bitdo ainsi que des volants Thrustmaster, Fanatec, Logitech.
 
-Et c'est en cumulant ces deux exercices que l'idée de créer notre propre distribution est née : Obtenir un système d'exploitation stable, accessible et orienté gaming. Il répond à tous les aspects au cahier des charges GLF.
+Plusieurs éditions sont proposées :
 
-Ce projet est avant tout un projet communautaire, pour Gaming Linux Fr. Il est également un défi, relevé par la communauté.
-
+- Standard
+- Mini
+- Studio & Studio Pro
