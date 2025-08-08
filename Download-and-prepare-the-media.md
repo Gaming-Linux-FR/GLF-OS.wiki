@@ -3,7 +3,7 @@
 
 # <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/requirement.svg" width="24"> Prerequisites
 
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> A USB flash drive with a minimum capacity of 8GB.
+- <img width="28" alt="usbKey" src="https://github.com/user-attachments/assets/deffde6b-f23c-4c0b-b94f-78379e2612ca" /> A USB flash drive with a minimum capacity of 8GB.
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/balenaEtcher.png" width="32"> [balenaEtcher](https://etcher.balena.io/#download-etcher)
 
 > [!CAUTION]
@@ -20,7 +20,7 @@
 1. Download the checksum file from one of the download links.
 2. Use a checksum verification tool to compare the downloaded file with the provided checksum.
 
-## <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/usbKey.svg" width="32"> Make the USB bootable
+## <img width="28" alt="usbKey" src="https://github.com/user-attachments/assets/deffde6b-f23c-4c0b-b94f-78379e2612ca" /> Make the USB bootable
 
 1. **Plug in your USB drive**: Insert the USB drive into your computer.
 2. **Open balenaEtcher**: Launch the Balena Etcher application.
