@@ -2,7 +2,7 @@
 > - Cette documentation est en cours de rédaction et est sujet aux changements.
 
 <p align="center">
-<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="128">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/testing/assets/logo/logo-128.png" width="128">
 </p>
 
 # GLF OS
