@@ -4,13 +4,13 @@
 # 📋 Pré-requis
 
 - <img width="28" alt="usbKey" src="https://github.com/user-attachments/assets/deffde6b-f23c-4c0b-b94f-78379e2612ca" /> Une clé USB d'une capacité minimale de 8 Go.
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/balenaEtcher.png" width="32"> [balenaEtcher](https://etcher.balena.io/#download-etcher)
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/stable/docs/assets/images/balenaEtcher.png" width="32"> [balenaEtcher](https://etcher.balena.io/#download-etcher)
 
 > [!CAUTION]
 > Nous vous recommandons l'utilisation de balenaEtcher à la place de Ventoy lors du flash de l'iso.
 > L'utilisation de Ventoy semble parfois bloquer l'iso d'installation à "l'étape 1" du boot, ce n'est pas systématique ni spécifique à GLF-OS.
 
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/assets/images/logo.png" width="24"> Une image ISO GLF OS, téléchargeable depuis [notre site web](https://www.gaminglinux.fr/glf-os/#brxe-rwextw).
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/stable/assets/logo/logo-256.png" width="24"> Une image ISO GLF OS, téléchargeable depuis [notre site web](https://www.gaminglinux.fr/glf-os/#brxe-rwextw).
 
 - 🖥️ Un ordinateur répondant à la [configuration minimale](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configuration-mat%C3%A9rielle-minimale).
 - 🌐 Une connexion internet.
