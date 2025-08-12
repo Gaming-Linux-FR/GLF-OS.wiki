@@ -15,7 +15,7 @@
    
 ### ⚙️ Configuration initiale
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/testing/docs/pages/documentation/installationAssets/00.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/00.png">
 
 1. **Menu de démarrage** : Un menu apparaît. Restez sur la première option. Si vous avez plus de 16Go de RAM, vous pouvez charger l'ISO dans la mémoire RAM avec l'option **copytoram**.
 2. **Connexion Internet** : Si vous utilisez le Wi-Fi, connectez-vous en cliquant en haut à droite de l'écran, puis sélectionnez "Wi-Fi" et connectez-vous à votre réseau.
