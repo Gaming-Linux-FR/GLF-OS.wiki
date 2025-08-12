@@ -15,40 +15,40 @@
    
 ### ⚙️ Configuration initiale
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/00.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/00.png">
 
 1. **Menu de démarrage** : Un menu apparaît. Restez sur la première option. Si vous avez plus de 16Go de RAM, vous pouvez charger l'ISO dans la mémoire RAM avec l'option **copytoram**.
 2. **Connexion Internet** : Si vous utilisez le Wi-Fi, connectez-vous en cliquant en haut à droite de l'écran, puis sélectionnez "Wi-Fi" et connectez-vous à votre réseau.
 
 ### 🪄 Assistant d'installation
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/01.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/01.png">
 > <b>Langue</b> : Sélectionnez votre langue.
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/02.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/02.png">
 > <b>TimeZone</b>: Sélectionnez votre emplacement pour définir le fuseau horaire.
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/03.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/03.png">
 > <b>Clavier</b> : Sélectionnez la disposition de votre clavier.
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/04.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/04.png">
 > <b>Informations utilisateur</b> : Remplissez les informations relatives à votre utilisateur.
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/05.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/05.png">
 > <b>Environnement de bureau</b> : Sélectionnez l'environnement de bureau GNOME.
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/06.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/06.png">
 > <b>Partitionnement</b> : Cliquez sur "Effacer le disque".
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/07.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/07.png">
 > <b>Lancement de l'installation</b> : Cliquez sur "Installer".
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/08.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/08.png">
 > La barre de chargement restera *bloqué* un moment à 46%, c'est normal. Cliquez sur la loupe en bas à droite pour voir les détails de l'installation.
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/09.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/09.png">
 
-> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/omnislash/docs/pages/documentation/installationAssets/10.png">
+> <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/pages/documentation/installationAssets/10.png">
 
 ### ✅ Finalisation
 
