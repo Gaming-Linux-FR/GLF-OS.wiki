@@ -1,7 +1,7 @@
 >[!WARNING]
 > This page is under construction and may be incomplete.
 
-# <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/assets/images/requirement.svg" width="24"> Prerequisites
+# 📋 Prerequisites
 
 - <img width="28" alt="usbKey" src="https://github.com/user-attachments/assets/deffde6b-f23c-4c0b-b94f-78379e2612ca" /> A USB flash drive with a minimum capacity of 8GB.
 - <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/docs/assets/images/balenaEtcher.png" width="32"> [balenaEtcher](https://etcher.balena.io/#download-etcher)
