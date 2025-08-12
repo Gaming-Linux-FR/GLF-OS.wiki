@@ -4,6 +4,10 @@
 > - Some of the features described may not yet be merged.
 > - See this [pull request](https://github.com/GLF-OS/Nixos-by-GLF/pull/100).
 
+<p align="center">
+<img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/assets/logo/logo-128.png" width="128">
+</p>
+
 # GLF-OS
 
 Gaming Linux Fr is a community of enthusiasts centered around a Discord server, a website, and Vinceff's YouTube channel.
