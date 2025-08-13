@@ -16,6 +16,7 @@ Les imprimantes sont pris en charge, vous n'avez qu'à l'ajouter à GNOME !
 > Si votre imprimante n'est pas pris en charge, faites-le nous savoir en ouvrant une issue sur github ou via discord. 
 
 Côté gaming GLF OS est solide avec tous les logiciels utiles pour jouer pré-installés.
+
 Sont présents : 
 - Steam avec proton ge pré installé,
 - Heroic launcher (pour les stores epic games et gog par exemple),
