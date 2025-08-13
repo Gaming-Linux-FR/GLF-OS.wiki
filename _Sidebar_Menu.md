@@ -9,7 +9,8 @@
   - [Les outils GLF](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Les-outils-GLF-pour-vous-simplifier-la-vie)
   - [A propos des mises à jour](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/A-propos-des-mise-%C3%A0-jour)
   - [Les commandes GLF](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Les-commandes-sp%C3%A9cifiques-%C3%A0-GLF-OS)
-  - [Configurations utilisateur personnalisées](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configurations-personnalis%C3%A9es)  
+  - [Configurations utilisateur personnalisées](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configurations-personnalis%C3%A9es)
+  - [Basculer de Stable à Testing (et vice et versa)](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Basculer-de-Stable-%C3%A0-Testing-(et-vice-et-versa))
 * **Assistance**
   - [Formulaire de dépannage](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Formulaire-de-d%C3%A9pannage)
   - [Aider l'utilisateur](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Aider-l'utilisateur)  
