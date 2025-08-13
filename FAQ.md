@@ -9,7 +9,7 @@
 - [Mon installation reste bloquée à 46% !](#mon-installation-reste-bloquée-à-46-)
 - [Je ne vois que GNOME et KDE comme choix d'environnement de bureau, avez-vous l'intention de supporter d'autres environnements ?](#je-ne-vois-que-gnome-et-kde-comme-choix-denvironnement-de-bureau-avez-vous-lintention-de-supporter-dautres-environnements-)
 - [Je viens d'installer GLF OS et la logithèque n'est pas présente. Que faire ?](#je-viens-dinstaller-glf-os-et-la-logithèque-nest-pas-présente-que-faire-)
-- [Puis-je passer GLF OS en "unstable" ?](#puis-je-passer-glf-os-en-unstable-)
+- [Puis-je passer GLF OS en "testing" ?](#puis-je-passer-glf-os-en-unstable-)
 - [Comment mon système se met à jour ?](#comment-mon-système-se-met-à-jour-)
 - [Comment afficher ou retirer les informations affichées en haut de l'écran lorsqu'on lance un jeu ?](#comment-afficher-ou-retirer-les-informations-affichées-en-haut-de-lécran-lorsquon-lance-un-jeu-)
 - [J’ai un problème avec GLF OS, que faire ?](#jai-un-problème-avec-glf-os-que-faire-)
@@ -73,7 +73,7 @@ La logithèque que nous proposons est Easy Flatpak et elle est fournie en flatpa
 
 Plus d'informations à ce sujet [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/EasyFlatpak-n'est-pas-install%C3%A9).
 
-## Puis-je passer GLF OS en "unstable" ? 
+## Puis-je passer GLF OS en "testing" ? 
 
 Si vous avez déjà installé la version stable, il vous est possible de passer sur la version testing. Pour cela, vous trouverez toutes les étapes à réaliser [ici](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Basculer-de-Stable-%C3%A0-Testing-(et-vice-et-versa)).
 
