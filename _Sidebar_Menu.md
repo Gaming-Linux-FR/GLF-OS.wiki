@@ -36,6 +36,7 @@
   - [About update](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/About-update)
   - [GLF Commands](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/GLF-Commands)
   - [Custom user configuration](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Custom-user-configuration)
+  - [Switch from stable to testing version and vice‐versa](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Switch-from-stable-to-testing-version-and-vice%E2%80%90versa)
 * **Support**
   - [Troubleshooting form](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Troubleshooting-form)
   - [Help user](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Help-User)
