@@ -35,7 +35,3 @@ Si GLF OS est principalement axée sur le Gaming, elle offre aussi, par exemple,
 Vous pouvez faire ce choix directement à l'installation de GLF OS ou plus tard grâce à l'outil "GLF-OS Environment Selection" qui permet de changer d'environnement de bureau et d'édition.
 
 <img alt="GLF-OS-Beta-Edition" src="https://github.com/user-attachments/assets/740b65e3-ce72-46c3-866a-11c0e60d83a0" />
-
-## Basculer de Stable à Testing (et vice et versa)
-
-Blabla
