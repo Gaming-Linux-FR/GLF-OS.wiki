@@ -15,7 +15,26 @@ Les imprimantes sont pris en charge, vous n'avez qu'à l'ajouter à GNOME !
 > Les principaux pilotes sont présents pour répondre à un large panel de matériel. 
 > Si votre imprimante n'est pas pris en charge, faites-le nous savoir en ouvrant une issue sur github ou via discord. 
 
-Plusieurs outils sont mis à disposition pour vos besoins quotidiens, comme :
+Côté gaming GLF OS est solide avec tous les logiciels utiles pour jouer pré-installés.
+Sont présents : 
+- Steam avec proton ge pré installé,
+- Heroic launcher (pour les stores epic games et gog par exemple),
+- Lutris,
+- Mangohud,
+- discord
+
+Pour la version studio GLF OS rajoute en plus des logiciels gaming : 
+- OBS,
+- Kdenlive,
+- Gimp,
+- Audacity,
+- Freetube,
+- Blender,
+- Davinci Resolve (version gratuite)
+  
+La version studio pro quand à elle proposera la version payante de Davinci Resolve.
+
+D'autres outils sont mis à disposition pour vos besoins quotidiens, comme :
 
 - Une logithèque
 - Un gestionnaire de disque
