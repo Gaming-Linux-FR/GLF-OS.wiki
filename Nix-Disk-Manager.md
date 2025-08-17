@@ -1,3 +1,6 @@
+>[!WARNING]
+> Cette page est en travaux et peut être incomplète.
+
 Nix Disk Manager est un outil développé par GLF qui permet de monter un disque secondaire automatiquement à chaque démarrage.
 Voici la façon dont il faut l'utiliser : 
 
