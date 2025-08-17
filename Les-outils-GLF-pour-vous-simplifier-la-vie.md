@@ -14,6 +14,7 @@ Nous avons aussi créé des groupes d'application classés par thème : Gaming, 
 GLF OS est fournit avec un outil de gestion de disques.
 Vous pourrez monter vos disques secondaires via une interface graphique.
 Vous les retrouverez ainsi automatiquement montés et accessibles à chaque redémarrage.
+Suivez le guide pour utiliser [Nix Disk Manager](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Nix-Disk-Manager)
 
 <img alt="GLF-OS-Beta-Nix-Disk-Manager" src="https://github.com/user-attachments/assets/83dd331f-56e2-4391-96fa-ab4a96e65d0c" />
 
