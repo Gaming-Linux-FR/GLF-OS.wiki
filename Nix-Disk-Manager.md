@@ -6,6 +6,8 @@
 Nix Disk Manager est un outil développé par GLF qui permet de monter un disque secondaire automatiquement à chaque démarrage.
 Voici la façon dont il faut l'utiliser : 
 
+<br/><br/>
+
 > 1. Entrer votre mot de passe au lancement de l'outil
 
 <br/><br/>
@@ -21,12 +23,12 @@ Voici la façon dont il faut l'utiliser :
 
 <br/><br/>
 
-> 5. Cliquer sur le petit bouton +
+> 5. Cliquer sur le petit bouton **+**
 > <img width="1022" alt="Capture d’écran du 2025-08-17 13-22-16" src="https://github.com/user-attachments/assets/c061b80f-8a08-455b-93cb-3880a2f0b8de" />
 
 <br/><br/>
 
-> 6. Nommer votre point de montage ex : /media/Test
+> 6. Nommer votre point de montage ex : `/media/Test`
 > 7. Cliquer sur la coche pour valider
 > <img width="1022" alt="Capture d’écran du 2025-08-17 13-23-27" src="https://github.com/user-attachments/assets/44609b58-ad4e-4334-8c50-5ce8e0f3d45b" />
 
