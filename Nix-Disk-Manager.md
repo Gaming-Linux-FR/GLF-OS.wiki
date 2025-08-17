@@ -12,13 +12,13 @@ Voici la façon dont il faut l'utiliser :
 
 <br/><br/>
 
-> 2. Cliquer sur le bouton C'est parti !
+> 2. Cliquer sur le bouton **C'est parti !**
 ><img width="1022" alt="Capture d’écran du 2025-08-17 13-13-47" src="https://github.com/user-attachments/assets/98a006cd-4b74-4275-8f5f-2ba86c3752f9" />
 
 <br/><br/>
 
 > 3. Affiche une liste des disques
-> 4. Cliquer sur le le  bouton gérer en dessous du disque que vous souhaitez monter au démarrage.
+> 4. Cliquer sur le le  bouton **gérer**, en dessous du disque que vous souhaitez monter au démarrage.
 > <img width="1022" alt="Capture d’écran du 2025-08-17 13-13-52" src="https://github.com/user-attachments/assets/b8d420cc-ebc8-49b7-a2aa-19629ba1f3aa" />
 
 <br/><br/>
@@ -34,7 +34,7 @@ Voici la façon dont il faut l'utiliser :
 
 <br/><br/>
 
-> 8. Cliquer sur Sauvegarder la configuration
+> 8. Cliquer sur **Sauvegarder la configuration**
 > <img width="1022" alt="Capture d’écran du 2025-08-17 13-24-11" src="https://github.com/user-attachments/assets/bb57fb2a-9ba3-4962-886a-b97ccc7e5563" />
 
 <br/><br/>
