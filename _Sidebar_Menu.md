@@ -13,10 +13,10 @@
   - [Configurations utilisateur personnalisées](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configurations-personnalis%C3%A9es)
   - [Basculer de Stable à Testing (et vice et versa)](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Basculer-de-Stable-%C3%A0-Testing-(et-vice-et-versa))
 * **Assistance**
-  - [Formulaire de dépannage](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Formulaire-de-d%C3%A9pannage)
+  - Formulaire de dépannage
   - [Aider l'utilisateur](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Aider-l'utilisateur)  
-  - [Débugguer la configuration d'un utilisateur à l'aide du flocon](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/D%C3%A9bugguer-la-configuration-d'un-utilisateur-%C3%A0-l'aide-du-flocon)
-  - [Erreur avec Nvidia Dynamic Boost](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-Nvidia-Dynamic-Boost)
+  - Débugguer la configuration d'un utilisateur à l'aide du flocon
+  - Erreur avec Nvidia Dynamic Boost
   - [Erreur avec Nvidia après la mise à jour](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Erreur-avec-Nvidia-apr%C3%A8s-la-mise-%C3%A0-jour)
 * **Développement**
   - [Comment contribuer](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Comment-contribuer)
@@ -39,10 +39,10 @@
   - [Custom user configuration](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Custom-user-configuration)
   - [Switch from stable to testing version and vice‐versa](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Switch-from-stable-to-testing-version-and-vice%E2%80%90versa)
 * **Support**
-  - [Troubleshooting form](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Troubleshooting-form)
+  - Troubleshooting form
   - [Help user](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Help-User)
-  - [Debug userconfiguration with flake](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Debug-user-configuration-with-flake)
-  - [Error Nvidia Dynamic Boost](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Error-Nvidia-Dynamic-Boost)
+  - Debug userconfiguration with flake
+  - Error Nvidia Dynamic Boost
   - [Error with Nvidia after update](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Error-with-Nvidia--after-update)
 * **Development**
   - [How to contribute](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/How-to-contribute)
