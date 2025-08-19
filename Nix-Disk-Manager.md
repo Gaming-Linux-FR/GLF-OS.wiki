@@ -24,7 +24,10 @@ Voici la façon dont il faut l'utiliser :
 <img width="1022" alt="NixDisk3" src="https://github.com/user-attachments/assets/b8dcd9c4-768e-4a29-b921-574a150c1b28" />
 
 
-6. Nommer votre point de montage (chemin vers lequel sera "monté" automatiquement votre disque) ex : `/media/Test`.
+6. Nommer votre point de montage* ex : `/media/Test`.
+
+> [!NOTE]
+>  Un point de montage est un dossier qui permet d'accéder au contenu d'un disque dur, clé USB, lecteur DVD, ou autre périphérique de stockage.
 
 7. Cliquer sur la coche pour valider.
 <img width="1022" alt="NixDisk4" src="https://github.com/user-attachments/assets/94764070-57d8-45dd-8091-db347d0c7a69" />
