@@ -1,10 +1,7 @@
->[!WARNING]
-> Cette page est en travaux et peut être incomplète.
-
 # 📋 Pré-requis
 
 - <img width="28" alt="usbKey" src="https://github.com/user-attachments/assets/deffde6b-f23c-4c0b-b94f-78379e2612ca" /> Une clé USB d'une capacité minimale de 8 Go.
-- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/stable/docs/assets/images/balenaEtcher.png" width="32"> [balenaEtcher](https://etcher.balena.io/#download-etcher)
+- <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/stable/docs/assets/images/balenaEtcher.png" width="32"> Avoir le logiciel [balenaEtcher](https://etcher.balena.io/#download-etcher)
 
 > [!CAUTION]
 > Nous vous recommandons l'utilisation de balenaEtcher à la place de Ventoy lors du flash de l'iso.
