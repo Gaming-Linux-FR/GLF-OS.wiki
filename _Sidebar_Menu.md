@@ -6,6 +6,7 @@
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation)  
 * **Tours d'horizon**
   - [Premier contact](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Premier-contact)
+    - [Les extensions](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Extensions)
   - [Les outils GLF](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Les-outils-GLF-pour-vous-simplifier-la-vie)
     - [Nix Disk Manager](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Nix-Disk-Manager)
   - [A propos des mises à jour](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/A-propos-des-mise-%C3%A0-jour)
