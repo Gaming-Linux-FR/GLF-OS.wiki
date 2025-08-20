@@ -34,6 +34,7 @@
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Install)
 * **Overview**
   - [First overview](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/First-overview)
+    - [Extensions](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Extensions_EN)
   - [GLF Tools](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/GLF-Tools)
     - [Nix Disk Manager](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Nix--Disk--Manager_EN)
   - [About update](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/About-update)
