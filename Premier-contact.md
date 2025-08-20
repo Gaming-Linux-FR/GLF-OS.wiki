@@ -1,9 +1,14 @@
 Après vous être connecté à votre session, vous remarquerez que GNOME est pré-configuré, et que vos pilotes graphiques sont déjà installés, que vous ayez une carte intel, amd ou nvidia, vous profitez d'ores et déjà, de pilotes frais prêts pour du gaming et du multimédia.
 
-Nous vous proposons des [extensions](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Extensions) comme `GSConnect` pour vous connecter à votre smartphone, `Caféine` pour désactiver le `screensaver` et la suspension automatique (pratique pour éviter la mise en veille durant vos sessions gamings). 
+Vous serez accueilli à votre arrivée par un écran de bienvenue qui vous présentera dans les grandes lignes GLF OS.
+
+<img width="930" alt="Capture d’écran du 2025-08-20 17-31-21" src="https://github.com/user-attachments/assets/9acb85b4-3ddf-47e9-b8df-593fbd4d2fa5" />
+
+
+Nous vous proposons des [extensions](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Extensions) comme `GSConnect`, `Caféine` par exemple. 
 
 L'extension `Dash-to-Dock` est également de la partie, les principaux launcher de jeux sont déjà épinglés !
-D'autres extensions sont disponibles dans l'application _extensions_ non actives par défaut (comme `Bing Wallpaper`, `blur my shell`, `Tilling shell`, et d'autres) :
+D'autres [extensions](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Extensions) sont disponibles dans l'application _extensions_ non actives par défaut (comme `Bing Wallpaper`, `blur my shell`, `Tilling shell`, et d'autres) :
 
 <img alt="GLF-OS-Beta-Extensions-Gnome" src="https://github.com/user-attachments/assets/65dcd7af-3470-4ff5-acf7-c259e2f0dc38" />
 
