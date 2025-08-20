@@ -39,4 +39,4 @@ Here's how to use it:
 
 <br/><br/>
 
-And that's it! The next time you restart, your disk will be automatically mounted.
+And that's it ! The next time you restart, your disk will be automatically mounted.
