@@ -16,11 +16,11 @@
 * **Gaming**
   - Launcher
     - [Steam](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Steam)
-    - [Battle.net](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Battle.net)
+    - [Battle.net](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris)
     - [Epic Games Store](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
-    - [Ubisoft Connect]
+    - [Ubisoft Connect](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris)
     - [GOG](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
-    - [EA app]
+    - [EA app](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris)
     - [Itch.io]
   - [Configurer son volant oversteer]
   - [Installer Sunshine]
