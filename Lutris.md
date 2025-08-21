@@ -49,6 +49,7 @@ Sélectionnez Battle.net
 <br/>
 
 7. Procédez à l'installation classique de Battle.net
+
 <img width="428"  alt="image" src="https://github.com/user-attachments/assets/5e05c7d2-c8ab-4036-82c4-aba5ae530b89" />
 
 <br/>
