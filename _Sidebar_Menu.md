@@ -6,14 +6,15 @@
   - [Installation](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Installation)  
 * **Tours d'horizon**
   - [Premier contact](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Premier-contact)
-    - [Les extensions](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Extensions)
-    - [Les launcher de jeux](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Launcher-de-jeux)
+    - [Les extensions](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Extensions)    
   - [Les outils GLF](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Les-outils-GLF-pour-vous-simplifier-la-vie)
     - [Monter un disque facilement](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Nix-Disk-Manager)
   - [A propos des mises à jour](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/A-propos-des-mise-%C3%A0-jour)
   - [Les commandes GLF](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Les-commandes-sp%C3%A9cifiques-%C3%A0-GLF-OS)
   - [Configurations utilisateur personnalisées](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configurations-personnalis%C3%A9es)
   - [Basculer de Stable à Testing (et vice et versa)](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Basculer-de-Stable-%C3%A0-Testing-(et-vice-et-versa))
+* **Gaming**
+  - [Les launcher de jeux](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Launcher-de-jeux)
 * **Assistance**
   - ~~Formulaire de dépannage~~
   - [Aider l'utilisateur](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Aider-l'utilisateur)  
