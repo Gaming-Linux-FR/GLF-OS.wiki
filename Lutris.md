@@ -1,4 +1,4 @@
-# Lutris
+
 Site officiel  : https://lutris.net
 
 <img width="2560" alt="Capture d’écran du 2025-08-21 18-35-57" src="https://github.com/user-attachments/assets/00e8131b-680d-4ad7-b92f-1be23be3e20b" />
@@ -11,4 +11,9 @@ Il est cependant moins simple à l'utilisation que les précédents. En revanche
 
 ## Battle.net
 
+<br/>
+
 ## Ubisoft Connect
+
+<br/>
+
