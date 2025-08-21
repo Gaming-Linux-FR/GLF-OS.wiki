@@ -1,3 +1,6 @@
+> [!WARNING]
+> Page en cours de rédaction
+
 Passer de AMD -> AMD rien à faire
 
 Passer de Nvidia -> AMD rien à faire ou virer le contenu 
