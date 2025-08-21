@@ -14,7 +14,7 @@
   - [Configurations utilisateur personnalisées](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Configurations-personnalis%C3%A9es)
   - [Basculer de Stable à Testing (et vice et versa)](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Basculer-de-Stable-%C3%A0-Testing-(et-vice-et-versa))
 * **Gaming**
-  - [Les launcher de jeux](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Launcher-de-jeux)
+  - Launcher
     - [Steam](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Steam)
 * **Assistance**
   - ~~Formulaire de dépannage~~
