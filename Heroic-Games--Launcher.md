@@ -7,3 +7,18 @@ Moins connus que Steam, Heroic Games Launcher fait la même chose que Steam, mai
 
 Son aspect moderne et sa facilité d'utilisation en font un outil indispensable.
 Vous pourrez suivre l'excellent [tuto](https://www.gaminglinux.fr/guide-heroic-game-launcher/) de Cardiac sur sa configuration aux petits oignons.
+
+<br/>
+
+## Epic Games Store
+
+<br/>
+
+## GOG
+
+<br/>
+
+## Prime Gaming
+
+<br/>
+
