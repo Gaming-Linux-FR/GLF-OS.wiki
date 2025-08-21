@@ -11,7 +11,7 @@ Sur GLF OS ils sont au nombre de 3  :
 ### Steam
 Site officiel : https://store.steampowered.com
 
-<img width="2560" alt="Capture d’écran du 2025-08-21 16-59-23" src="https://github.com/user-attachments/assets/8ebeb149-aba9-4b87-8e7f-36687b83d4b2" />
+<img width="2560" alt="Steam" src="https://github.com/user-attachments/assets/243d4a06-6a82-44a9-97b5-3b802b1935cc" />
 
 
 Le plus connu des launcher à n'en pas douter, steam est livré configuré et prêt à l'emploi.
