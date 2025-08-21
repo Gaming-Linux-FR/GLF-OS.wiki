@@ -1,5 +1,5 @@
 Plusieurs launcher sont livrés avec GLF OS.
-Les launchers de jeux s'articulent, en général, autour d'un magasin de jeux, d'une bibliothèque et d'autres outils de communication par exemple.
+Les launchers de jeux s'articulent, en général, autour d'un magasin de jeux, d'une bibliothèque et d'autres outils de communication.
 Sur GLF OS ils sont au nombre de 3  :
 
 1. Steam
