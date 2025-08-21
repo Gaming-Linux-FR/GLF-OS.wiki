@@ -82,10 +82,12 @@ Sélectionnez Battle.net
 <img width="364" height="775" alt="image" src="https://github.com/user-attachments/assets/30c30b81-0429-44d1-b5ec-9d9c834d0698" />
 
 <br/>
+<br/>
 
 13. Félicitations Battle.net est installer !
 <img width="1600" alt="BattleNet" src="https://github.com/user-attachments/assets/05a7e8cc-6827-4ed7-be2c-5e5ac3382894" />
 
+<br/>
 <br/>
 
 ## Ubisoft Connect
