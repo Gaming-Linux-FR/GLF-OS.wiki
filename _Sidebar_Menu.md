@@ -16,6 +16,14 @@
 * **Gaming**
   - Launcher
     - [Steam](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Steam)
+    - [Battle.net](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Battle.net)
+    - [Epic Games Store]
+    - [Ubisoft Connect]
+    - [GOG]
+    - [EA app]
+    - [Itch.io]
+  - [Configurer son volant oversteer]
+  - [Installer Sunshine]
 * **Assistance**
   - ~~Formulaire de dépannage~~
   - [Aider l'utilisateur](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Aider-l'utilisateur)  
