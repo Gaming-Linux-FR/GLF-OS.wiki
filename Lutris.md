@@ -19,9 +19,9 @@ Pour installer Battle.net avec Lutris vous devrez suivre ces étapes :
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/f393e4eb-254a-4d88-b262-b234a03aa77b" />
 
 <br/>
-
+<br/>
 2. Cliquez sur "Rechercher des installateurs sur le site de Lutris"
-
+<br/>
 <img width="710" alt="image" src="https://github.com/user-attachments/assets/7614b2fa-6275-4d33-ab49-f25f9abef17b" />
 
 <br/>
