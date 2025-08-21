@@ -19,7 +19,7 @@
       - [Activer Proton GE dans steam]
     - [Battle.net](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris#wiki-battle-net)
     - [Epic Games Store](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
-    - [Ubisoft Connect](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris)
+    - [Ubisoft Connect](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris#wiki-ubisoft-connect)
     - [GOG](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
     - [EA app](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris)
     - [Itch.io]
