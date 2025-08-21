@@ -7,4 +7,8 @@ Site officiel  : https://lutris.net
 Lutris est le dernier launcher installé  par défaut sur GLF OS, il permet d'installer des jeux de  n'importe qu'elles plateformes. Steam, Epic Games  Store, EA, Ubisoft, Steam, rien ne lui résiste.
 Il est cependant moins simple à l'utilisation que les précédents. En revanche couplé au site https://lutris.net il est un puissant outil pour installer ses jeux. Il est aussi une solution de choix pour des jeux utilisant d'autres launcher comme les jeux rockstar ou encore Star citizen.
 
+<br/>
+<br/>
+<br/>
+
 ## Battle.net
