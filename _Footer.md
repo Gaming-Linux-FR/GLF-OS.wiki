@@ -1,1 +1,1 @@
-[Site Gaming Linux Fr](https://www.gaminglinux.fr)--[Discord GLF](https://discord.gg/tqXyUMEwq3)
+[Site Gaming Linux Fr](https://www.gaminglinux.fr) -- [Discord GLF](https://discord.gg/tqXyUMEwq3)
