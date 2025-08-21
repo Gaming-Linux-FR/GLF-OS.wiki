@@ -2,11 +2,13 @@ Plusieurs launcher sont livrés avec GLF OS.<br/>
 Les launchers de jeux s'articulent, en général, autour d'un magasin de jeux, d'une bibliothèque et d'autres outils de communication.<br/>
 Sur GLF OS ils sont au nombre de 3  :
 
-1. Steam
-2. Heroic Games Launcher
-3. Lutris
+1. [Steam](#steam)
+2. [Heroic Games Launcher](#heroic-launcher)
+3. [Lutris](#lutris)
 
-<br/><br/>
+
+***
+
 
 ### Steam
 Site officiel : https://store.steampowered.com
