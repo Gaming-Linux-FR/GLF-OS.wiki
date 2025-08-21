@@ -17,9 +17,9 @@
   - Launcher
     - [Steam](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Steam)
     - [Battle.net](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Battle.net)
-    - [Epic Games Store]
+    - [Epic Games Store](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
     - [Ubisoft Connect]
-    - [GOG]
+    - [GOG](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
     - [EA app]
     - [Itch.io]
   - [Configurer son volant oversteer]
