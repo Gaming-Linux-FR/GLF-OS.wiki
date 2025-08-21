@@ -66,6 +66,18 @@ Sélectionnez Battle.net
 10. devienne cette fenêtre là
 <img width="810"  alt="image" src="https://github.com/user-attachments/assets/63b260cb-a9f8-4455-b8a7-48b0a0a009f9" />
 
+11. Fermez la fenêtre vous devriez voir Battle.net dans votre launcher Lutris
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/e8a8ef17-4983-465b-87db-c33567ffde88" />
+
+<br/>
+
+12. Doublez cliquez sur Battle.net, la fenêtre de connexion devrait apparaitre. Rentrez vos identifiants et cliquez sur "Se connecter"
+<img width="364" height="775" alt="image" src="https://github.com/user-attachments/assets/30c30b81-0429-44d1-b5ec-9d9c834d0698" />
+
+<br/>
+
+13. Félicitations Battle.net est installer !
+<img width="1600" alt="BattleNet" src="https://github.com/user-attachments/assets/05a7e8cc-6827-4ed7-be2c-5e5ac3382894" />
 
 <br/>
 
