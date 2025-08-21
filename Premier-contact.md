@@ -27,7 +27,7 @@ Les imprimantes sont pris en charge, vous n'avez qu'à l'ajouter à GNOME !
 
 <br/><br/>
 
-Côté gaming GLF OS est solide avec tous les logiciels utiles pour jouer pré-installés.
+Côté gaming GLF OS est solide avec tous les logiciels et [launcher](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Launcher-de-jeux) utiles pour jouer pré-installés.
 
 Sont présents : 
 - Steam avec proton ge pré installé,
