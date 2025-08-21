@@ -19,4 +19,4 @@ Dans ce cas précis il faudra modifier le fichier `/etc/nixos/configuration.nix`
 Ici nous sommes dans la situation inverse de celle du dessus.
 Il faut ajouter le  bloc  de ligne suivant  :  
 <img width="604" height="166" alt="SupprimerNvidia" src="https://github.com/user-attachments/assets/1ac64698-1f88-41e0-a2c7-b9e668cb7f2c" />  <br/>
-dans le fichier `/etc/nixos/customConfig/default.nix` ou bien dans `/etc/nixos/configuration.nix`
+dans le fichier `/etc/nixos/customConfig/default.nix`
