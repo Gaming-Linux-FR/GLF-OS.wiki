@@ -21,7 +21,7 @@
     - [Epic Games Store](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
     - [Ubisoft Connect](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris#wiki-ubisoft-connect)
     - [GOG](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
-    - [EA app](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris)
+    - [EA app](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris#wiki-ea-app)
     - [Itch.io]
   - [Configurer son volant oversteer]
   - [Installer Sunshine]
