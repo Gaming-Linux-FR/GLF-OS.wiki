@@ -1,5 +1,5 @@
 Plusieurs launcher sont livrés avec GLF OS.
-Les launchers de jeux s'articulent, en général, d'un magasin de jeux, d'une bibliothèque et d'autres outils de communication par exemple.
+Les launchers de jeux s'articulent, en général, autour d'un magasin de jeux, d'une bibliothèque et d'autres outils de communication par exemple.
 Sur GLF OS ils sont au nombre de 3  :
 
 1. Steam
@@ -11,7 +11,7 @@ Sur GLF OS ils sont au nombre de 3  :
 ### Steam
 Site officiel : https://store.steampowered.com
 
-Le plus connus des launcher à n'en pas douter, steam est livré configuré et prêt à l'emploi.
+Le plus connu des launcher à n'en pas douter, steam est livré configuré et prêt à l'emploi.
 Il ne vous restera qu'a monter, éventuellement, votre disque dur de jeux grâce à l'outil GLF Nix Disk Manager et cliquer sur **Jouer**
 ### Heroic Launcher
 Site officiel : https://heroicgameslauncher.com
