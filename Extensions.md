@@ -61,3 +61,18 @@ Permet de disposer les fenêtres automatiquement suivant un schémas choisi.
 **[Vitals](https://github.com/corecoding/Vitals)**
 
 Affiche les informations de votre système (temperature, % d'utilisation ram et cpu, etc).
+
+<br/>
+Toutes ces extensions sont regroupées dans l'application _Extensions_  qui  vous  permet de les activer, de les désactiver.
+
+<img width="1222"  alt="Capture d’écran du 2025-08-21 18-42-01" src="https://github.com/user-attachments/assets/ce264e36-7388-4cf7-a93e-2f212b307ffe" />
+
+Mais aussi d'accéder à leurs paramètres.
+
+<br/>
+
+<img width="651" alt="Capture d’écran du 2025-08-21 18-43-24" src="https://github.com/user-attachments/assets/df28c5bc-3198-49fe-ae71-0ef3c47c4a9c" />
+
+<br/>
+
+<img width="372" alt="Capture d’écran du 2025-08-21 18-43-38" src="https://github.com/user-attachments/assets/a1231dac-f3e5-45d0-a355-7a68b8cf9d99" />
