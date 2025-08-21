@@ -63,6 +63,7 @@ Permet de disposer les fenêtres automatiquement suivant un schémas choisi.
 Affiche les informations de votre système (temperature, % d'utilisation ram et cpu, etc).
 
 <br/>
+
 Toutes ces extensions sont regroupées dans l'application _Extensions_  qui  vous  permet de les activer, de les désactiver.
 
 <img width="1222"  alt="Capture d’écran du 2025-08-21 18-42-01" src="https://github.com/user-attachments/assets/ce264e36-7388-4cf7-a93e-2f212b307ffe" />
