@@ -18,10 +18,11 @@
     - [Steam](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Steam)
       - [Activer Proton GE dans steam]
     - [Battle.net](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris#wiki-battle-net)
-    - [Epic Games Store](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
+    - [Epic Games Store](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher#wiki-epic-games-store)
     - [Ubisoft Connect](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris#wiki-ubisoft-connect)
-    - [GOG](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher)
+    - [GOG](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher#wiki-gog)
     - [EA app](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris#wiki-ea-app)
+    - [Prime Gaming](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher#wiki-prime-gaming)
     - [Itch.io]
   - [Configurer son volant oversteer]
   - [Installer Sunshine]
