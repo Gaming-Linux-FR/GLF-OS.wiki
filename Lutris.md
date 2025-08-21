@@ -53,10 +53,10 @@ Sélectionnez Battle.net
 <img width="428"  alt="image" src="https://github.com/user-attachments/assets/5e05c7d2-c8ab-4036-82c4-aba5ae530b89" />
 
 <br/>
-
+<br/>
 8. Une fois l'installation terminée cette la fenêtre de connexion apparaît. Fermez-là !
 <img width="364" alt="image" src="https://github.com/user-attachments/assets/1d56a83c-8e27-4dcb-87dc-cfe8849251d6" />
-
+<br/>
 <br/>
 
 9. Attendez que cette fenêtre ci
