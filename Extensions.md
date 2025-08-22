@@ -68,6 +68,16 @@ Toutes ces extensions sont regroupées dans l'application _Extensions_  qui  vou
 
 > [!NOTE]
 > Vous trouverez extension en appuyant 2 fois sur la touche Super de votre clavier.
+>
+> ![Super2Times](https://github.com/user-attachments/assets/a32c15cf-5aa8-4e4b-97bb-92f9d29a707c)
+> 
+> 
+> Vous pouvez aussi y accéder en cliquant sur le bouton activités en haut à gauche.
+> 
+> ![Activities](https://github.com/user-attachments/assets/523a327b-1561-49d8-b55e-1443fee3d9c2)
+
+
+
 
 
 <br/>
