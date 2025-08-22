@@ -66,6 +66,17 @@ Affiche les informations de votre système (temperature, % d'utilisation ram et 
 
 Toutes ces extensions sont regroupées dans l'application _Extensions_  qui  vous  permet de les activer, de les désactiver.
 
+> [!NOTE]
+> Vous trouverez extension en appuyant 2 fois sur la touche Super de votre clavier.
+
+
+<br/>
+<br/>
+<p align="center">
+<img width="109" alt="image" src="https://github.com/user-attachments/assets/22c66206-eaf7-4e3e-a190-8f84a6a2de78" />
+</p>
+<br/>
+
 <img width="1222"  alt="Capture d’écran du 2025-08-21 18-42-01" src="https://github.com/user-attachments/assets/ce264e36-7388-4cf7-a93e-2f212b307ffe" />
 
 Mais aussi d'accéder à leurs paramètres.
