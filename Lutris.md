@@ -1,3 +1,5 @@
+>[!WARNING]
+> Cette page est en travaux et peut être incomplète.
 
 Site officiel  : https://lutris.net
 
