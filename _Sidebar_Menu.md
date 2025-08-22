@@ -23,7 +23,7 @@
     - [GOG](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher#wiki-gog)
     - [EA app](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris#wiki-ea-app)
     - [Prime Gaming](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Heroic-Games--Launcher#wiki-prime-gaming)
-    - [Itch.io]
+    - [Itch.io](https://github.com/Gaming-Linux-FR/GLF-OS/wiki/Lutris#wiki-ea-app#wiki-itch-io)
   - [Configurer son volant oversteer]
   - [Installer Sunshine]
 * **Assistance**
