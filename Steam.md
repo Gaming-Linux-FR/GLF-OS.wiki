@@ -1,8 +1,8 @@
 >[!WARNING]
 > Cette page est en travaux et peut être incomplète.
 
-
-Site officiel : https://store.steampowered.com
+> [!NOTE]
+> Site officiel : https://store.steampowered.com
 
 <img width="2560" alt="Steam" src="https://github.com/user-attachments/assets/243d4a06-6a82-44a9-97b5-3b802b1935cc" />
 
