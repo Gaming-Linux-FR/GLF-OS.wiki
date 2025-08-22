@@ -1,4 +1,7 @@
-### Heroic Launcher
+>[!WARNING]
+> Cette page est en travaux et peut être incomplète.
+
+
 Site officiel : https://heroicgameslauncher.com
 <img width="2682" alt="Capture d’écran du 2025-08-21 18-33-01" src="https://github.com/user-attachments/assets/e36c8521-e2be-471c-8f6c-89ecb1108ba7" />
 
