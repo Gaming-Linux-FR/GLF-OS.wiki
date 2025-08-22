@@ -55,6 +55,10 @@ Sélectionnez Battle.net
 <br/>
 <br/>
 8. Une fois l'installation terminée cette la fenêtre de connexion apparaît. Fermez-là !
+
+<br/>
+<br/>
+
 <img width="364" alt="image" src="https://github.com/user-attachments/assets/1d56a83c-8e27-4dcb-87dc-cfe8849251d6" />
 
 <br/>
@@ -84,7 +88,7 @@ Sélectionnez Battle.net
 <br/>
 <br/>
 
-13. Félicitations Battle.net est installer !
+13. Félicitations Battle.net est installé !
 <img width="1600" alt="BattleNet" src="https://github.com/user-attachments/assets/05a7e8cc-6827-4ed7-be2c-5e5ac3382894" />
 
 <br/>
