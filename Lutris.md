@@ -60,12 +60,12 @@ Sélectionnez Battle.net
 <br/>
 <br/>
 
-9. Attendez que cette fenêtre ci
+9. Attendez que cette fenêtre ci ...
 <img width="810"  alt="image" src="https://github.com/user-attachments/assets/b14f15bd-d28d-4a5f-9914-0e9dfebfd8c6" />
 
 <br/>
 
-10. devienne cette fenêtre là
+10. ... devienne cette fenêtre là
 <img width="810"  alt="image" src="https://github.com/user-attachments/assets/63b260cb-a9f8-4455-b8a7-48b0a0a009f9" />
 
 11. Fermez la fenêtre vous devriez voir Battle.net dans votre launcher Lutris
