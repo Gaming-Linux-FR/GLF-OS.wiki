@@ -99,3 +99,7 @@ Sélectionnez Battle.net
 <br/>
 
 ## Ea app
+
+<br/>
+
+## Itch.io
