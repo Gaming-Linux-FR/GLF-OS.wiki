@@ -1,5 +1,5 @@
 > [!WARNING]
-> - Cette documentation est en cours de rédaction et est sujet aux changements.
+> - Cette documentation a été migrée ici : https://framagit.org/gaming-linux-fr/glf-os/glf-os/-/wikis/home
 
 <p align="center">
 <img src="https://github.com/Gaming-Linux-FR/GLF-OS/blob/83b383c128b71821530391a34046550cf2f47997/assets/logo/logo-128.png" width="128">
